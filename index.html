@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#24533f">
+<title>意大利语考前工作台</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="iconbtn back" id="backBtn" aria-label="返回" hidden>‹</button>
+  <div class="brand"><span class="flag"></span>意大利语考前工作台</div>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="layout">
+  <nav class="sidebar" id="sidebar"></nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<nav class="tabbar" id="tabbar">
+  <a href="#/grammar" data-sec="grammar"><span>📘</span>语法</a>
+  <a href="#/units" data-sec="units"><span>📗</span>单元</a>
+  <a href="#/mock" data-sec="mock"><span>📝</span>模拟</a>
+  <a href="#/wrong" data-sec="wrong"><span>❗</span>错题</a>
+  <a href="#/cheat" data-sec="cheat"><span>⚡</span>速查</a>
+</nav>
+<div id="hlbar" class="hlbar" hidden>
+  <span class="hl-label">高亮</span>
+  <button data-c="y" class="sw y" aria-label="黄色"></button>
+  <button data-c="g" class="sw g" aria-label="绿色"></button>
+  <button data-c="b" class="sw b" aria-label="蓝色"></button>
+  <button data-c="p" class="sw p" aria-label="粉色"></button>
+  <button data-c="x" class="rm">移除</button>
+</div>
+<div id="pop" class="pop" hidden></div>
+<script src="vocab-data.js"></script>
+<script src="grammar-data.js"></script>
+<script src="units-data.js"></script>
+<script src="cheat-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
