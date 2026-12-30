@@ -1,5 +1,5 @@
 /* 离线缓存：首次打开时下载核心页面与脚本；词库与精读 MP3 在播放时自动按需缓存，确保安装快速且离线可用。 */
-const VERSION='sentence-audio-20261231';
+const VERSION='layout-playback-20261231';
 const CACHE='pronto-mobile-'+VERSION;
 const AUDIO_CACHE='pronto-audio-v1';
 const ASSETS=["app.js", "audio-manifest.js", "curriculum.js", "index.html", "learning-core.js", "lessons.js", "listening-data.js", "listening.js", "manifest.webmanifest", "mnemonics.js", "progress-store.js", "pwa.js", "reading-data.js", "reading-glossary.js", "reading.js", "roots.js", "seed-progress.js", "styles.css", "vocabulary.js", "audio/ferragni.m4a", "audio/joanna.m4a", "audio/martina.m4a", "audio/trentino.m4a", "audio/yukari.m4a", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png"];

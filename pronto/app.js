@@ -9,6 +9,11 @@ let currentLesson=1,revealed=false,bankOpen=false,bankRevealed=new Set(),rapidRe
 let reviewActive=false,reviewFilter='today',lessonFilter='unit',lastDay=Learning.day();
 let drillMode='dictation',drillIndex=0,drillOrder=[],drillSubmitted=false,quizSubmitted=new Set();
 let speechTimer=null,utterance=null,activeAudioBtn=null;
+
+function preferPlaybackSession(){
+  try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}
+}
+preferPlaybackSession();
 const sharedAudio=new Audio();
 sharedAudio.preload='auto';
 sharedAudio.playsInline=true;
@@ -55,6 +60,7 @@ function speakWithTTS(text,automatic=false){
 }
 function speakItalian(text,automatic=false,btn=null){
   const clean=String(text||'').trim();if(!clean)return;
+  preferPlaybackSession();
   if(typeof ListeningPractice!=='undefined')ListeningPractice.pause();
   cancelSpeech();
   const mp3=typeof AUDIO_MANIFEST!=='undefined'?AUDIO_MANIFEST[normAudioKey(clean)]:null;
@@ -62,7 +68,6 @@ function speakItalian(text,automatic=false,btn=null){
     if(btn){activeAudioBtn=btn;btn.classList.add('is-playing')}
     sharedAudio.src=mp3;
     sharedAudio.playbackRate=1.0;
-    try{sharedAudio.load()}catch{}
     const p=sharedAudio.play();
     if(p&&typeof p.catch==='function'){
       p.catch(err=>{

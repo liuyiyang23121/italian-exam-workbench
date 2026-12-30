@@ -49,6 +49,7 @@ const ReadingPractice=(()=>{
   }
   function togglePassageAudio(t){
     if(!t||!t.audio)return;
+    try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch{}
     if(typeof ListeningPractice!=='undefined')ListeningPractice.pause();
     if(window.ProntoAudio)window.ProntoAudio.stop(true);
     if(playingId===t.id&&!rdAudio.paused){

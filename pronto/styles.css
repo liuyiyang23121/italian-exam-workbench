@@ -225,3 +225,9 @@ html{scroll-padding-top:calc(var(--nav-h) + 8px)}
 .rd-gloss-src{margin:8px 0 0;font-size:.76rem;color:#7a8580}
 .rd-tok{cursor:pointer;border-radius:4px;padding:0 1px;transition:background .12s}
 .rd-tok:hover,.rd-tok.is-picked{background:#ffe8d6}
+
+/* 2026-12-31：手机上中文放在意大利语下面，不再挤在右侧 */
+#reading .rd-line{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+#reading .rd-line-main{width:100%;min-width:0}
+#reading .rd-it{min-width:0;overflow-wrap:anywhere}
+#reading .rd-zh{display:block;width:100%;box-sizing:border-box}
