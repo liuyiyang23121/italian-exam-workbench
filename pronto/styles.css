@@ -339,3 +339,9 @@ html{scroll-padding-top:calc(var(--nav-h) + 8px)}
 
 .rd-drill-star{border:1px solid #d6cdba;background:#fff;color:#6b5c43;padding:5px 10px;border-radius:999px;font-size:.78rem;font-weight:700;cursor:pointer;white-space:nowrap}
 .rd-drill-star.is-on{background:#f5be41;border-color:#d89c1e;color:#4a2d00}
+
+/* 2027-01-02 防止 390px 手机端横向撑宽 */
+#reading,#reading-panel,#reading .rd-card,#reading .rd-section,#reading .rd-g-card,#reading .rd-g-lesson,#reading .rd-g-lbody,#reading .rd-syn-card,#reading .rd-oral-card,#reading .rd-drill-card{max-width:100%;min-width:0;box-sizing:border-box}
+#reading .rd-tbl-wrap{max-width:100%;overflow-x:auto;display:block}
+#reading .rd-jump-bar{max-width:100%;box-sizing:border-box}
+#reading .rd-oral-meta code{overflow-wrap:anywhere;word-break:break-word}
