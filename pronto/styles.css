@@ -231,3 +231,111 @@ html{scroll-padding-top:calc(var(--nav-h) + 8px)}
 #reading .rd-line-main{width:100%;min-width:0}
 #reading .rd-it{min-width:0;overflow-wrap:anywhere}
 #reading .rd-zh{display:block;width:100%;box-sizing:border-box}
+
+/* ==== 2027-01-02 全功能升级：导航锚点 + 深度语法精讲 + 句法口语问答 + 本单元自动标色刷词 ==== */
+.rd-jump-bar{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.rd-jump-bar::-webkit-scrollbar{display:none}
+.rd-jump-pill{flex:0 0 auto;text-decoration:none;font-size:.84rem;font-weight:600;color:#173c35;background:#f4efe4;border:1px solid #dfd6c3;padding:7px 12px;border-radius:999px;white-space:nowrap}
+.rd-jump-pill:active{background:#e7decb}
+
+.rd-deep-block{margin-top:22px;padding-top:16px;border-top:2px solid #ebe4d5}
+.rd-deep-brief{margin:0 0 14px;padding:12px 14px;background:#f5f9f7;border-left:4px solid #1f6b5c;border-radius:10px;font-size:.9rem;line-height:1.6;color:#233530}
+.rd-g-card{background:#fff;border:1px solid #e7e1d3;border-radius:14px;padding:14px;margin-bottom:14px}
+.rd-g-subhead{margin:0 0 10px;font-size:.95rem;color:#173c35}
+.rd-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+.rd-tbl{width:100%;border-collapse:collapse;font-size:.83rem;min-width:300px}
+.rd-tbl th{background:#edf4f1;color:#173c35;text-align:left;padding:7px 8px;border:1px solid #d9e5e0;font-weight:700}
+.rd-tbl td{padding:7px 8px;border:1px solid #e8e2d5;color:#2a3531;vertical-align:top;line-height:1.45}
+.rd-tbl tr:nth-child(even) td{background:#faf8f3}
+
+.rd-trap-box{background:#fff5f2;border:1px solid #f0c2b4;border-radius:14px;padding:12px 14px;margin-bottom:14px}
+.rd-trap-box h4{margin:0 0 8px;font-size:.92rem;color:#9b2c1a}
+.rd-trap-box ul{margin:0;padding-left:18px;font-size:.86rem;line-height:1.6;color:#4a251f}
+.rd-trap-box li{margin-bottom:4px}
+
+.rd-g-lessons{display:flex;flex-direction:column;gap:10px}
+.rd-g-lesson{background:#fff;border:1px solid #e5dfd1;border-radius:14px;overflow:hidden}
+.rd-g-lesson>summary{list-style:none;cursor:pointer;padding:13px 14px;display:flex;flex-direction:column;gap:4px;background:#faf7f0}
+.rd-g-lesson>summary::-webkit-details-marker{display:none}
+.rd-g-lbadge{display:inline-block;align-self:flex-start;font-size:.73rem;font-weight:700;color:#1f6b5c;background:#dff0ea;padding:2px 8px;border-radius:999px}
+.rd-g-lesson>summary strong{font-size:.98rem;color:#173c35}
+.rd-g-lsub{font-size:.82rem;color:#5f6b66}
+.rd-g-lbody{padding:12px 14px 16px;border-top:1px solid #ece6d9}
+.rd-g-intro{margin:0 0 12px;font-size:.88rem;line-height:1.6;color:#33443e;background:#f7f5ee;padding:10px 12px;border-radius:10px}
+.rd-g-sec{margin-bottom:16px}
+.rd-g-sec:last-child{margin-bottom:0}
+.rd-g-sec h5{margin:0 0 6px;font-size:.93rem;color:#173c35}
+.rd-g-p{margin:0 0 7px;font-size:.87rem;line-height:1.62;color:#2f3a36}
+.rd-g-exlist{display:flex;flex-direction:column;gap:8px;margin-top:8px}
+.rd-g-ex{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 11px;background:#f8f6f0;border-radius:10px;border:1px solid #ece6d8}
+.rd-g-ex-txt{min-width:0;flex:1}
+.rd-g-ex-it{margin:0 0 3px;font-size:.92rem;font-weight:600;color:#173c35;overflow-wrap:anywhere}
+.rd-g-ex-zh{margin:0;font-size:.82rem;color:#5a6560}
+.rd-g-subbox{margin-top:12px;padding:10px 12px;border-radius:12px;font-size:.85rem;line-height:1.55}
+.rd-g-subbox.is-warn{background:#fff6f3;border:1px solid #f0cabf}
+.rd-g-subbox.is-tip{background:#f3f8f5;border:1px solid #cde4d7}
+.rd-g-subbox h5{margin:0 0 6px;font-size:.88rem}
+.rd-g-subbox ul{margin:0;padding-left:18px}
+.rd-bad{color:#b3301c;text-decoration:line-through}
+.rd-good{color:#1b6e44;font-weight:700}
+.rd-why{font-size:.8rem;color:#5e524e;margin-top:2px}
+
+.rd-syn-list{display:flex;flex-direction:column;gap:12px;margin-bottom:18px}
+.rd-syn-card{background:#fff;border:1px solid #e5dfd1;border-radius:14px;padding:13px 14px}
+.rd-syn-top{display:flex;align-items:center;gap:8px;margin-bottom:6px;flex-wrap:wrap}
+.rd-syn-num{font-size:.73rem;font-weight:700;background:#e6f0ec;color:#174f43;padding:2px 8px;border-radius:999px}
+.rd-syn-struct{font-size:.85rem;font-weight:600;color:#7a4b13;background:#fdf6e7;border:1px solid #ecd9b0;padding:6px 10px;border-radius:8px;margin-bottom:8px;line-height:1.45}
+.rd-syn-exp{margin:0 0 6px;font-size:.87rem;line-height:1.58;color:#2c3733}
+.rd-syn-pit{margin:0 0 8px;font-size:.83rem;color:#9b2c1a;background:#fff4f0;padding:6px 9px;border-radius:8px;line-height:1.5}
+
+.rd-oral-bar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0 10px}
+.rd-oral-bar h4{margin:0;font-size:.98rem;color:#173c35}
+.rd-mini-btn{padding:6px 11px;font-size:.8rem}
+.rd-oral-list{display:flex;flex-direction:column;gap:12px}
+.rd-oral-card{background:#fff;border:1px solid #e5dfd1;border-radius:14px;padding:13px 14px}
+.rd-oral-q,.rd-oral-a,.rd-oral-fu{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.rd-oral-qtxt,.rd-oral-atxt{min-width:0;flex:1}
+.rd-oral-badge{display:inline-block;font-size:.72rem;font-weight:700;background:#173c35;color:#fff;padding:2px 8px;border-radius:999px;margin-bottom:4px}
+.rd-oral-qit{margin:0 0 3px;font-size:.97rem;font-weight:700;color:#173c35;line-height:1.45}
+.rd-oral-qzh{margin:0;font-size:.83rem;color:#5a6661}
+.rd-oral-a{margin-top:10px;padding:10px 11px;background:#f3f9f6;border-radius:11px;border:1px solid #d5e9df}
+.rd-oral-abadge{display:inline-block;font-size:.72rem;font-weight:700;color:#155d3c;background:#d8efe3;padding:2px 8px;border-radius:999px;margin-bottom:4px}
+.rd-oral-ait{margin:0 0 3px;font-size:.93rem;font-weight:600;color:#12382b;line-height:1.5}
+.rd-oral-azh{margin:0;font-size:.83rem;color:#415c51}
+.rd-oral-hidden-tip{margin:10px 0 0;font-size:.83rem;color:#7a6a52;background:#fbf7ee;padding:8px 10px;border-radius:9px}
+.rd-oral-meta{margin-top:8px;font-size:.82rem;color:#3d4a45;line-height:1.5}
+.rd-oral-meta code{background:#f3efe6;padding:2px 6px;border-radius:6px;font-family:inherit;font-weight:600;color:#173c35}
+.rd-oral-fu{margin-top:9px;padding:9px 11px;background:#fff8ec;border:1px solid #efd5a1;border-radius:10px}
+.rd-oral-fubadge{display:inline-block;font-size:.72rem;font-weight:700;color:#8f4d06;background:#fce4b6;padding:2px 8px;border-radius:999px;margin-bottom:3px}
+.rd-oral-fuit{margin:0 0 2px;font-size:.88rem;font-weight:600;color:#4a2f08}
+.rd-oral-fuzh{margin:0;font-size:.8rem;color:#75582e}
+.rd-oral-trap{margin:8px 0 0;font-size:.81rem;color:#52615b;line-height:1.45}
+
+/* 本单元刷词 + 自动标色 */
+.rd-drill-tip{margin:0 0 10px;font-size:.85rem;line-height:1.55;color:#4d5a55;background:#faf7f0;padding:9px 12px;border-radius:10px}
+.rd-drill-toolbar{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.rd-drill-filters{display:flex;gap:8px;flex-wrap:wrap}
+.rd-df-btn{border:1px solid #d8d0bf;background:#fff;color:#2c3b36;padding:7px 12px;border-radius:999px;font-size:.84rem;font-weight:600;cursor:pointer}
+.rd-df-btn.active{background:#173c35;color:#fff;border-color:#173c35}
+.rd-drill-reset{border:none;background:transparent;color:#9e3c28;font-size:.8rem;font-weight:600;cursor:pointer;padding:6px 8px;text-decoration:underline}
+.rd-drill-list{display:flex;flex-direction:column;gap:9px}
+.rd-drill-card{background:#fff;border:1.5px solid #e5dfd1;border-radius:14px;padding:11px 13px;cursor:pointer;transition:background .15s,border-color .15s}
+.rd-drill-card.is-marked{background:#fff3d6;border-color:#e5b85c}
+.rd-drill-top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.rd-drill-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+.rd-drill-it{font-size:1.05rem;color:#173c35;overflow-wrap:anywhere}
+.rd-drill-badge{font-size:.71rem;font-weight:700;color:#8a4f00;background:#fde2a2;padding:2px 7px;border-radius:999px;white-space:nowrap}
+.rd-drill-acts{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.rd-drill-peek{border:1px solid #d6cdba;background:#faf7f0;color:#173c35;padding:5px 10px;border-radius:999px;font-size:.78rem;font-weight:600;cursor:pointer;white-space:nowrap}
+.rd-drill-card.is-marked .rd-drill-peek{background:#fff9ea;border-color:#dfb04f}
+.rd-drill-body{margin-top:10px;padding-top:9px;border-top:1px dashed #dfd2b5}
+.rd-drill-zh{margin:0 0 8px;font-size:.96rem;font-weight:700;color:#1e2b27;line-height:1.45}
+.rd-drill-ex{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 10px;background:rgba(255,255,255,.72);border-radius:10px}
+.rd-drill-exit{margin:0 0 2px;font-size:.86rem;font-weight:600;color:#173c35}
+.rd-drill-exzh{margin:0;font-size:.8rem;color:#55635d}
+.rd-drill-foot{margin-top:8px;display:flex;justify-content:flex-end}
+.rd-drill-clearone{border:1px solid #c9a14a;background:#fff;color:#6e4400;padding:4px 10px;border-radius:999px;font-size:.76rem;font-weight:600;cursor:pointer}
+.rd-drill-empty{padding:18px 14px;text-align:center;color:#68746f;background:#faf8f3;border-radius:12px;font-size:.88rem}
+
+.rd-drill-star{border:1px solid #d6cdba;background:#fff;color:#6b5c43;padding:5px 10px;border-radius:999px;font-size:.78rem;font-weight:700;cursor:pointer;white-space:nowrap}
+.rd-drill-star.is-on{background:#f5be41;border-color:#d89c1e;color:#4a2d00}

@@ -1,5 +1,4 @@
-/* 课文精读数据：17 个单元 × 2 篇短文（共 34 篇）= 1 篇《AZIONE!》课本场景改编 + 1 篇本单元词汇与句式综合短文。
-   每篇包含：逐句中意对照、MP3 真人朗读音频、本单元新词与难点词精讲（notes）、常见句式与核心表达（patterns）、理解小测（q）。 */
+/* 课文精读数据：每单元 3 篇短文（51 篇，覆盖 A1-A2 与博科尼口语实战） */
 const READING = [
   {
     "unit": 1,
@@ -379,6 +378,153 @@ const READING = [
             "晚餐（阴性名词）"
           ]
         ]
+      },
+      {
+        "id": "u1-campus",
+        "title": "Il primo giorno alla Bocconi",
+        "zh": "博科尼校园第一天：自我介绍与新同学",
+        "kind": "实战对话",
+        "level": "A1",
+        "audio": "audio/r/u1-campus.m4a",
+        "s": [
+          [
+            "Buongiorno! Scusa, è questa l'aula del corso di italiano?",
+            "你好！打扰一下，这是意大利语课的教室吗？"
+          ],
+          [
+            "Sì, è proprio questa! Entra pure, la lezione comincia tra cinque minuti.",
+            "是的，就是这间！请进吧，课程五分钟后开始。"
+          ],
+          [
+            "Grazie mille! Mi chiamo Lin, sono cinese, di Shanghai.",
+            "非常感谢！我叫林，我是中国人，来自上海。"
+          ],
+          [
+            "Piacere, io sono Giulia, sono di Torino ma abito a Milano con mio fratello.",
+            "幸会，我叫朱莉娅，我是都灵人，但现在和我哥哥住在米兰。"
+          ],
+          [
+            "Che bello! Quanti anni hai, Giulia?",
+            "真不错！朱莉娅，你多大了？"
+          ],
+          [
+            "Ho ventidue anni e studio economia. E tu, che lingue parli?",
+            "我二十二岁，学经济。你呢，你会说哪些语言？"
+          ],
+          [
+            "Parlo cinese, inglese e un po' di italiano, ma voglio imparare bene.",
+            "我会说中文、英语和一点意大利语，但我想学好。"
+          ],
+          [
+            "Sei già molto bravo! Hai una penna e un quaderno per prendere appunti?",
+            "你已经很棒了！你有笔和本子记笔记吗？"
+          ],
+          [
+            "Sì, ho una penna nera e un quaderno viola nello zaino.",
+            "有，我背包里有一支黑笔和一个紫色本子。"
+          ],
+          [
+            "Perfetto! Allora sediamoci vicino alla finestra, così vediamo bene la lavagna.",
+            "太好了！那我们坐窗边吧，这样能看清黑板。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "proprio",
+            "pos": "副词",
+            "zh": "正是；确实",
+            "form": "不变形",
+            "usage": "è proprio questa 正是这间；proprio bene 非常好"
+          },
+          {
+            "word": "entra pure",
+            "pos": "祈使+副词",
+            "zh": "请进吧；尽管进",
+            "form": "entrare 的 tu 祈使式 + pure（表客气允许）",
+            "usage": "accomodati pure 请随便坐；chiedi pure 尽管问"
+          },
+          {
+            "word": "tra cinque minuti",
+            "pos": "时间短语",
+            "zh": "五分钟后",
+            "form": "tra / fra + 时间段",
+            "usage": "la lezione comincia tra cinque minuti 课五分钟后开始"
+          },
+          {
+            "word": "bravo / brava",
+            "pos": "形容词",
+            "zh": "能干的；出色的",
+            "form": "阳单 bravo，阴单 brava，复数 bravi/brave",
+            "usage": "Sei molto bravo! 你真厉害！（夸人学习/做事棒）"
+          },
+          {
+            "word": "prendere appunti",
+            "pos": "动词短语",
+            "zh": "记笔记",
+            "form": "prendere + appunti（阳性复数）",
+            "usage": "un quaderno per prendere appunti 用来记笔记的本子"
+          },
+          {
+            "word": "sediamoci",
+            "pos": "反身祈使式",
+            "zh": "我们坐下吧",
+            "form": "sedersi 的 noi 祈使式：sediamo + ci",
+            "usage": "sediamoci vicino alla finestra 我们坐窗边吧"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "È questa + 名词…?",
+            "inText": "Scusa, è questa l'aula del corso di italiano?",
+            "explain": "确认地点或物品是不是自己要找的那个，口语非常高频。",
+            "examples": [
+              "È questo il tuo zaino? 这是你的背包吗？",
+              "È questa la fermata giusta? 这是正确的那一站吗？"
+            ]
+          },
+          {
+            "pattern": "Sono di + 城市, ma abito a + 城市",
+            "inText": "Sono di Torino ma abito a Milano con mio fratello.",
+            "explain": "口语考试自我介绍高分句：区分「老家哪里（essere di）」和「现在住哪（abitare a）」。",
+            "examples": [
+              "Sono di Shanghai ma abito a Milano. 我是上海人，但住在米兰。",
+              "È di Roma ma studia a Bologna. 他是罗马人，但在博洛尼亚读书。"
+            ]
+          },
+          {
+            "pattern": "per + 动词原形（表目的）",
+            "inText": "Hai una penna e un quaderno per prendere appunti?",
+            "explain": "per 后直接跟动词原形，表示「为了…… / 用来……」。",
+            "examples": [
+              "Studio italiano per parlare con gli amici. 我学意大利语是为了和朋友聊天。",
+              "Uso un'app per ripassare le parole. 我用一款应用复习单词。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Di dov'è Giulia e dove abita adesso?",
+            "朱莉娅是哪里人，现在住在哪里？",
+            [
+              "È di Milano e abita a Torino.",
+              "È di Torino ma abita a Milano con suo fratello.",
+              "È di Shanghai e abita da sola."
+            ],
+            1,
+            "文中 Giulia 说：sono di Torino ma abito a Milano con mio fratello。"
+          ],
+          [
+            "Che cosa ha Lin nello zaino?",
+            "林的背包里有什么？",
+            [
+              "Un libro rosso e una chiave.",
+              "Una penna nera e un quaderno viola.",
+              "Solo il cellulare."
+            ],
+            1,
+            "Lin 说：ho una penna nera e un quaderno viola nello zaino。"
+          ]
+        ]
       }
     ]
   },
@@ -751,6 +897,153 @@ const READING = [
             "车站（阴性名词）"
           ]
         ]
+      },
+      {
+        "id": "u2-bocconi",
+        "title": "Domande pratiche prima della lezione",
+        "zh": "课前实用提问：书、教室与时间",
+        "kind": "口语情景",
+        "level": "A1",
+        "audio": "audio/r/u2-bocconi.m4a",
+        "s": [
+          [
+            "Scusi professoressa, posso fare una domanda prima dell'esame?",
+            "打扰一下教授，考试前我可以问一个问题吗？"
+          ],
+          [
+            "Certo, dimmi pure! Qual è il tuo dubbio?",
+            "当然，尽管说吧！你的疑问是什么？"
+          ],
+          [
+            "Quali libri e quali quaderni dobbiamo portare il giorno della prova?",
+            "考试那天我们需要带哪些书和哪些本子？"
+          ],
+          [
+            "Dovete portare solo una penna blu o nera e un documento di identità.",
+            "你们只需要带一支蓝笔或黑笔，还有身份证件。"
+          ],
+          [
+            "Capisco. E quanti esercizi ci sono nella parte scritta?",
+            "明白了。那笔试部分有多少道练习题？"
+          ],
+          [
+            "Ci sono quattro esercizi: grammatica, vocabolario, lettura e un breve testo.",
+            "有四道题：语法、词汇、阅读和一篇小作文。"
+          ],
+          [
+            "Quanto tempo abbiamo per finire tutto il test?",
+            "我们有多少时间完成整个测验？"
+          ],
+          [
+            "Avete un'ora e mezza, quindi dovete gestire bene i minuti.",
+            "你们有一个半小时，所以要合理安排时间。"
+          ],
+          [
+            "Com'è invece la parte orale? È molto difficile?",
+            "那口语部分怎么样？很难吗？"
+          ],
+          [
+            "Non preoccuparti: facciamo una conversazione sugli argomenti delle lezioni.",
+            "别担心：我们就课上讲过的主题进行对话。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "dubbio",
+            "pos": "阳性名词",
+            "zh": "疑问；困惑",
+            "form": "复数 dubbi",
+            "usage": "Qual è il tuo dubbio? 你的疑问是什么？；senza dubbio 毫无疑问"
+          },
+          {
+            "word": "documento di identità",
+            "pos": "名词短语",
+            "zh": "身份证件（护照/居留/学生证）",
+            "form": "阳性单数",
+            "usage": "portare un documento di identità 带身份证件"
+          },
+          {
+            "word": "parte scritta / orale",
+            "pos": "名词短语",
+            "zh": "笔试部分 / 口试部分",
+            "form": "la parte（阴性）+ 形容词",
+            "usage": "superare la parte scritta 通过笔试部分"
+          },
+          {
+            "word": "un'ora e mezza",
+            "pos": "时间短语",
+            "zh": "一个半小时",
+            "form": "ora 为阴性元音开头，用 un'ora；mezza 随阴性变",
+            "usage": "abbiamo un'ora e mezza 我们有一个半小时"
+          },
+          {
+            "word": "gestire",
+            "pos": "动词(-isc-)",
+            "zh": "安排；管理",
+            "form": "io gestisco, tu gestisci, lui gestisce",
+            "usage": "gestire bene il tempo 合理安排时间"
+          },
+          {
+            "word": "non preoccuparti",
+            "pos": "否定反身祈使",
+            "zh": "别担心",
+            "form": "non + 动词原形（tu 否定祈使式）",
+            "usage": "Non preoccuparti, andrà bene! 别担心，会顺利的！"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "Qual è + 单数 / Quali + 复数",
+            "inText": "Quali libri e quali quaderni dobbiamo portare il giorno della prova?",
+            "explain": "提问「哪一个 / 哪些」。注意 Qual è 不加撇号，复数一律用 quali。",
+            "examples": [
+              "Qual è l'aula giusta? 哪间是正确的教室？",
+              "Quali argomenti escono all'esame? 考试会考哪些主题？"
+            ]
+          },
+          {
+            "pattern": "Quanto / Quanta / Quanti / Quante + 名词",
+            "inText": "Quanti esercizi ci sono nella parte scritta? / Quanto tempo abbiamo?",
+            "explain": "quanto 必须和后面名词保持性数一致：tempo(阳单)→quanto，esercizi(阳复)→quanti。",
+            "examples": [
+              "Quante pagine dobbiamo studiare? 我们要学多少页？",
+              "Quanta acqua bevi al giorno? 你每天喝多少水？"
+            ]
+          },
+          {
+            "pattern": "Com'è + 单数名词？",
+            "inText": "Com'è invece la parte orale?",
+            "explain": "询问某人/某事「怎么样」，是口语考官最爱用来引导描述的问句。",
+            "examples": [
+              "Com'è la tua università? 你的大学怎么样？",
+              "Com'è il professore di italiano? 意大利语老师怎么样？"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Che cosa devono portare gli studenti all'esame?",
+            "学生考试必须带什么？",
+            [
+              "Il dizionario e il libro.",
+              "Una penna blu o nera e un documento di identità.",
+              "Il computer e gli appunti."
+            ],
+            1,
+            "教授说：Dovete portare solo una penna blu o nera e un documento di identità。"
+          ],
+          [
+            "Quanto dura la parte scritta del test?",
+            "笔试部分持续多长时间？",
+            [
+              "Un'ora.",
+              "Un'ora e mezza.",
+              "Due ore."
+            ],
+            1,
+            "教授回答：Avete un'ora e mezza。"
+          ]
+        ]
       }
     ]
   },
@@ -1095,6 +1388,149 @@ const READING = [
           [
             "capisco",
             "明白、听懂（原形 capire）（-isc- 动词）"
+          ]
+        ]
+      },
+      {
+        "id": "u3-routine",
+        "title": "Una giornata tipica da studente a Milano",
+        "zh": "米兰留学生的典型一天",
+        "kind": "拓展精读",
+        "level": "A1",
+        "audio": "audio/r/u3-routine.m4a",
+        "s": [
+          [
+            "Ogni mattina apro la finestra, preparo un caffè e ascolto un podcast in italiano.",
+            "每天早上我打开窗户，煮一杯咖啡，听一集意大利语播客。"
+          ],
+          [
+            "Prima di uscire controllo l'orario delle lezioni e metto i libri nello zaino.",
+            "出门前我查看课程表，把书放进背包。"
+          ],
+          [
+            "Alle otto e mezzo prendo il tram e arrivo in università in venti minuti.",
+            "八点半我坐有轨电车，二十分钟到大学。"
+          ],
+          [
+            "Durante la lezione seguo con attenzione, leggo i testi e scrivo molte parole nuove.",
+            "上课时我认真听讲，读课文并记下很多新词。"
+          ],
+          [
+            "A mezzogiorno pranzo con i miei coinquilini e parliamo dei nostri progetti.",
+            "中午我和室友吃午饭，聊聊我们的计划。"
+          ],
+          [
+            "Nel pomeriggio vado in biblioteca perché preferisco studiare in un posto silenzioso.",
+            "下午我去图书馆，因为我更喜欢在安静的地方学习。"
+          ],
+          [
+            "Quando finisco i compiti, comincio a ripassare i verbi irregolari ad alta voce.",
+            "做完作业后，我开始大声复习不规则动词。"
+          ],
+          [
+            "La sera torno a casa, cucino la pasta e guardo una serie italiana con i sottotitoli.",
+            "晚上我回家，煮意面，看带字幕的意大利剧。"
+          ],
+          [
+            "Dopo cena continuo a leggere dieci pagine del libro e poi dormo subito.",
+            "晚饭后我继续读十页书，然后马上睡觉。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "prima di + 不定式",
+            "pos": "介词短语",
+            "zh": "在……之前",
+            "form": "prima di 后接动词原形",
+            "usage": "prima di uscire 出门前；prima di dormire 睡觉前"
+          },
+          {
+            "word": "coinquilini",
+            "pos": "阳性复数名词",
+            "zh": "室友们",
+            "form": "单数 coinquilino / coinquilina",
+            "usage": "abito con due coinquilini 我和两个室友同住"
+          },
+          {
+            "word": "preferisco",
+            "pos": "动词(-isc-)",
+            "zh": "我更喜欢",
+            "form": "preferire 的 io 现在时（加 -isc-）",
+            "usage": "preferisco studiare in biblioteca 我更喜欢在图书馆学习"
+          },
+          {
+            "word": "finisco",
+            "pos": "动词(-isc-)",
+            "zh": "我完成/结束",
+            "form": "finire 的 io 现在时（加 -isc-）",
+            "usage": "quando finisco i compiti 当我做完作业"
+          },
+          {
+            "word": "comincio a + 不定式",
+            "pos": "动词搭配",
+            "zh": "开始做……",
+            "form": "cominciare a + 原形",
+            "usage": "comincio a ripassare 我开始复习"
+          },
+          {
+            "word": "continuo a + 不定式",
+            "pos": "动词搭配",
+            "zh": "继续做……",
+            "form": "continuare a + 原形",
+            "usage": "continuo a leggere 我继续读"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "cominciare a / continuare a / imparare a + 原形",
+            "inText": "Comincio a ripassare i verbi irregolari ad alta voce.",
+            "explain": "本单元核心句型：表示开始、继续、学会做某事时，动词后必须加介词 a 再接原形。",
+            "examples": [
+              "Continuo a studiare anche la domenica. 我周日也继续学习。",
+              "Imparo a cucinare piatti italiani. 我学着做意大利菜。"
+            ]
+          },
+          {
+            "pattern": "preferire + 动词原形 / 名词",
+            "inText": "Preferisco studiare in un posto silenzioso.",
+            "explain": "-isc- 类高频动词 preferire 直接接动词原形，表达个人偏好，口语考官常问。",
+            "examples": [
+              "Preferisco il tè al caffè. 比起咖啡我更喜欢茶。",
+              "Preferisci studiare da solo o in gruppo? 你更喜欢独自学还是小组学？"
+            ]
+          },
+          {
+            "pattern": "in + 时间段（表花费时长）",
+            "inText": "Arrivo in università in venti minuti.",
+            "explain": "用 in 表示「花多长时间完成某动作」，区别于 tra（多长时间之后）。",
+            "examples": [
+              "Faccio la spesa in mezz'ora. 我半小时买完菜。",
+              "Arrivo a piedi in dieci minuti. 我走路十分钟到。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Perché lo studente va in biblioteca nel pomeriggio?",
+            "为什么这位学生下午去图书馆？",
+            [
+              "Perché lì c'è il caffè gratuito.",
+              "Perché preferisce studiare in un posto silenzioso.",
+              "Perché non ha libri a casa."
+            ],
+            1,
+            "文中说：vado in biblioteca perché preferisco studiare in un posto silenzioso。"
+          ],
+          [
+            "Che cosa fa la sera per praticare l'italiano?",
+            "他晚上做什么来练习意大利语？",
+            [
+              "Guarda una serie italiana con i sottotitoli e legge dieci pagine.",
+              "Va al cinema con il professore.",
+              "Ascolta solo musica inglese."
+            ],
+            0,
+            "文中提到：guardo una serie italiana con i sottotitoli 和 continuo a leggere dieci pagine。"
           ]
         ]
       }
@@ -1456,6 +1892,153 @@ const READING = [
             "快的 / 慢的（反义形容词）"
           ]
         ]
+      },
+      {
+        "id": "u4-armadio",
+        "title": "Cosa metto oggi? Un invito speciale",
+        "zh": "今天穿什么？参加一场特别的聚会",
+        "kind": "实战对话",
+        "level": "A1",
+        "audio": "audio/r/u4-armadio.m4a",
+        "s": [
+          [
+            "Stasera c'è la festa del club di danza, ma non so cosa mettere!",
+            "今晚有舞蹈社的聚会，但我不知道穿什么！"
+          ],
+          [
+            "Apri l'armadio e guardiamo insieme. Vuoi uno stile elegante o comodo?",
+            "打开衣柜我们一起看。你想要优雅风还是舒适风？"
+          ],
+          [
+            "Vorrei qualcosa di comodo ma carino, perché balliamo per tutta la sera.",
+            "我想要舒服又好看的，因为我们要跳一整晚舞。"
+          ],
+          [
+            "Che ne dici di questa camicia bianca e di quei pantaloni neri molto ampi?",
+            "这件白衬衫配那条很宽松的黑裤子怎么样？"
+          ],
+          [
+            "La camicia bianca è bella, però è un po' leggera e fuori fa freddo.",
+            "白衬衫很好看，但有点薄，外面很冷。"
+          ],
+          [
+            "Hai ragione! Allora sopra puoi mettere il cappotto lungo blu scuro.",
+            "你说得对！那外面你可以穿那件深蓝色长外套。"
+          ],
+          [
+            "E le scarpe? Quelle vecchie sono basse e comode, ma un po' brutte.",
+            "那鞋子呢？那双旧的低跟又舒服，但有点丑。"
+          ],
+          [
+            "Prendi gli stivali marroni: sono moderni, caldi e vanno bene con tutto.",
+            "穿那双棕色靴子吧：时尚、暖和，而且百搭。"
+          ],
+          [
+            "Ottima idea! Aggiungo anche una sciarpa rosa chiaro per dare un po' di colore.",
+            "好主意！我再加一条浅粉色围巾提亮一下颜色。"
+          ],
+          [
+            "Perfetto! Sei davvero elegante e pronta per una serata fantastica.",
+            "完美！你真的很优雅，准备好迎接美妙的夜晚了。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "qualcosa di + 阳单形容词",
+            "pos": "固定结构",
+            "zh": "某种……的东西",
+            "form": "qualcosa di 后形容词固定用阳性单数",
+            "usage": "qualcosa di comodo 舒服的东西；qualcosa di caldo 热的东西"
+          },
+          {
+            "word": "Che ne dici di…?",
+            "pos": "口语惯用语",
+            "zh": "你觉得……怎么样？",
+            "form": "征求意见的最高频表达",
+            "usage": "Che ne dici di questa camicia? 你觉得这件衬衫怎么样？"
+          },
+          {
+            "word": "blu scuro / rosa chiaro",
+            "pos": "颜色形容词",
+            "zh": "深蓝 / 浅粉",
+            "form": "blu、rosa、viola 不变；颜色+chiaro/scuro 时整个词组不变",
+            "usage": "pantaloni blu scuro 深蓝裤子；una sciarpa rosa chiaro 浅粉围巾"
+          },
+          {
+            "word": "ampi",
+            "pos": "形容词",
+            "zh": "宽敞的；宽松的",
+            "form": "原形 ampio（阳复 ampi，阴单 ampia，阴复 ampie）",
+            "usage": "pantaloni ampi 宽松裤子；un'aula ampia 宽敞的教室"
+          },
+          {
+            "word": "andare bene con tutto",
+            "pos": "动词短语",
+            "zh": "百搭；配什么都好看",
+            "form": "andare bene con + 名词",
+            "usage": "Le scarpe nere vanno bene con tutto. 黑鞋百搭。"
+          },
+          {
+            "word": "avere ragione",
+            "pos": "动词短语",
+            "zh": "有道理；说得对",
+            "form": "avere + ragione（无冠词）",
+            "usage": "Hai ragione! 你说得对！反义：avere torto"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "qualcosa di + 阳性单数形容词",
+            "inText": "Vorrei qualcosa di comodo ma carino.",
+            "explain": "意大利语里 qualcosa（某事/某物）后面接形容词，必须加介词 di，且形容词固定用阳性单数。",
+            "examples": [
+              "Cerco qualcosa di semplice ma elegante. 我在找简单但优雅的东西。",
+              "C'è qualcosa di nuovo? 有什么新鲜事吗？"
+            ]
+          },
+          {
+            "pattern": "Che ne dici di + 名词/动词原形？",
+            "inText": "Che ne dici di questa camicia bianca e di quei pantaloni neri?",
+            "explain": "提出建议或征求对方意见的万能口语，比 Ti piace 更地道。",
+            "examples": [
+              "Che ne dici di mangiare una pizza? 去吃披萨怎么样？",
+              "Che ne dici di questo colore? 你觉得这个颜色怎么样？"
+            ]
+          },
+          {
+            "pattern": "形容词性数配合 + 特殊不变颜色",
+            "inText": "Aggiungo anche una sciarpa rosa chiaro.",
+            "explain": "普通形容词随名词性数变（pantaloni neri, scarpe vecchie），但 blu/rosa/viola 及带 chiaro/scuro 的复合色永远不变。",
+            "examples": [
+              "Due gonne viola 两条紫色裙子",
+              "Degli stivali verde scuro 几双深绿靴子"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Perché non sceglie solo la camicia bianca?",
+            "为什么她不只穿白衬衫？",
+            [
+              "Perché è troppo stretta.",
+              "Perché è un po' leggera e fuori fa freddo.",
+              "Perché non le piace il bianco."
+            ],
+            1,
+            "文中说：è un po' leggera e fuori fa freddo，所以外面加了深蓝长外套。"
+          ],
+          [
+            "Quali scarpe decide di indossare alla fine?",
+            "最后她决定穿哪双鞋？",
+            [
+              "Le scarpe vecchie e basse.",
+              "Gli stivali marroni.",
+              "Le scarpe da ginnastica rosse."
+            ],
+            1,
+            "朋友建议穿 gli stivali marroni，她回答 Ottima idea!。"
+          ]
+        ]
       }
     ]
   },
@@ -1809,6 +2392,149 @@ const READING = [
           [
             "a pranzo / a cena / a letto",
             "去吃午饭/晚饭/去睡觉（a 固定搭配）"
+          ]
+        ]
+      },
+      {
+        "id": "u5-quartiere",
+        "title": "Il mio quartiere a Milano: tra parco e negozi",
+        "zh": "我在米兰的街区：公园与商店之间",
+        "kind": "拓展精读",
+        "level": "A1",
+        "audio": "audio/r/u5-quartiere.m4a",
+        "s": [
+          [
+            "Abito in un quartiere tranquillo a sud del centro, molto vicino all'Università Bocconi.",
+            "我住在市中心以南一个安静的街区，离博科尼大学非常近。"
+          ],
+          [
+            "Sotto casa c'è una piccola piazza con una chiesa antica e due bar sempre aperti.",
+            "楼下有一个小广场，里面有一座古老的教堂和两家总是开着的咖啡馆。"
+          ],
+          [
+            "Di fronte alla piazza si trova un grande parco verde dove la gente corre ogni mattina.",
+            "广场对面有一个大绿地公园，人们每天早上在那里跑步。"
+          ],
+          [
+            "Accanto al parco ci sono una farmacia, un ufficio postale e un supermercato aperto fino alle nove.",
+            "公园旁边有一家药店、一家邮局和一家开到九点的超市。"
+          ],
+          [
+            "Se cammino per dieci minuti verso il centro, arrivo ai Navigli, pieni di ristoranti e librerie.",
+            "如果我往市中心走十分钟，就到了运河区，满是餐馆和书店。"
+          ],
+          [
+            "Nel weekend molte famiglie vanno fuori città, in campagna, al mare o in montagna.",
+            "周末很多家庭去城外，去乡村、海边或山上。"
+          ],
+          [
+            "Io invece resto spesso nel quartiere perché mi piace passeggiare tra i negozi locali.",
+            "而我经常留在街区里，因为我喜欢在本地小店之间散步。"
+          ],
+          [
+            "L'unico difetto della zona è il traffico del mattino vicino all'ospedale e alle scuole.",
+            "这片区域唯一的缺点是早上医院和学校附近的交通拥堵。"
+          ],
+          [
+            "Nel complesso però è un posto comodissimo per vivere e studiare.",
+            "但总体来说，这里是个生活和学习都非常方便的地方。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "a sud del centro",
+            "pos": "方位短语",
+            "zh": "在市中心以南",
+            "form": "a nord / sud / est / ovest di + 地点",
+            "usage": "a nord di Milano 在米兰以北；nel sud dell'Italia 在意大利南部"
+          },
+          {
+            "word": "di fronte alla",
+            "pos": "缩合介词短语",
+            "zh": "在……对面",
+            "form": "di fronte a + la = di fronte alla",
+            "usage": "di fronte alla stazione 在车站对面"
+          },
+          {
+            "word": "si trova",
+            "pos": "反身动词",
+            "zh": "位于；在",
+            "form": "trovarsi 的第三人称单数（复数 si trovano）",
+            "usage": "Il museo si trova in centro. 博物馆位于市中心。"
+          },
+          {
+            "word": "in campagna / al mare / in montagna",
+            "pos": "地点介词搭配",
+            "zh": "去乡村 / 去海边 / 去山上",
+            "form": "固定介词：campagna 和 montagna 用 in，mare 用 a+il=al",
+            "usage": "D'estate vado al mare, d'inverno in montagna."
+          },
+          {
+            "word": "difetto",
+            "pos": "阳性名词",
+            "zh": "缺点；不足",
+            "form": "复数 difetti；反义 pregio（优点）",
+            "usage": "L'unico difetto è il traffico. 唯一的缺点是交通。"
+          },
+          {
+            "word": "nel complesso",
+            "pos": "连接短语",
+            "zh": "总体来说；总的来说",
+            "form": "口语总结高分表达",
+            "usage": "Nel complesso è una città molto vivibile. 总的来说这是一座宜居城市。"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "方位短语 + 缩合介词（di fronte alla, accanto al, vicino all'）",
+            "inText": "Di fronte alla piazza si trova un grande parco; accanto al parco ci sono una farmacia e un ufficio.",
+            "explain": "方位词（di fronte a, accanto a, vicino a）遇定冠词必须缩合：a+la=alla, a+il=al, a+l'=all'。",
+            "examples": [
+              "Vicino all'università c'è la metro. 大学附近有地铁。",
+              "Accanto alla banca c'è un bar. 银行旁边有咖啡馆。"
+            ]
+          },
+          {
+            "pattern": "in + 区域/大地点 vs a + 城市/小地点",
+            "inText": "Molte famiglie vanno in campagna, al mare o in montagna.",
+            "explain": "口语考试极易丢分的介词搭配：in città, in centro, in periferia, in campagna, in montagna；a Milano, al mare, al parco。",
+            "examples": [
+              "Vado in ufficio a piedi. 我走路去办公室。",
+              "Andiamo al parco domenica? 我们周日去公园吗？"
+            ]
+          },
+          {
+            "pattern": "L'unico difetto è… / Nel complesso però…",
+            "inText": "L'unico difetto della zona è il traffico. Nel complesso però è un posto comodissimo.",
+            "explain": "口语评价城市或街区的「辩证高分模板」：先说优点，再提一个小缺点，最后用 nel complesso 总结。",
+            "examples": [
+              "L'unico difetto è che gli affitti sono cari. 唯一缺点是房租贵。",
+              "Nel complesso mi trovo benissimo qui. 总体而言我在这里过得很开心。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Che cosa si trova di fronte alla piazza?",
+            "广场对面有什么？",
+            [
+              "Un ospedale.",
+              "Un grande parco verde.",
+              "Una stazione ferroviaria."
+            ],
+            1,
+            "文中说：Di fronte alla piazza si trova un grande parco verde。"
+          ],
+          [
+            "Qual è l'unico difetto del quartiere?",
+            "这个街区唯一的缺点是什么？",
+            [
+              "Non ci sono supermercati.",
+              "È troppo lontano dall'università.",
+              "Il traffico del mattino vicino all'ospedale e alle scuole."
+            ],
+            2,
+            "文中指出：L'unico difetto della zona è il traffico del mattino vicino all'ospedale e alle scuole。"
           ]
         ]
       }
@@ -2167,6 +2893,153 @@ const READING = [
             "果酱（阴性名词）"
           ]
         ]
+      },
+      {
+        "id": "u6-mensa",
+        "title": "A pranzo in mensa: gusti e piatti preferiti",
+        "zh": "在食堂吃午饭：聊聊口味与最爱的菜",
+        "kind": "实战对话",
+        "level": "A1",
+        "audio": "audio/r/u6-mensa.m4a",
+        "s": [
+          [
+            "Che fame! Cosa prendi oggi a pranzo?",
+            "好饿啊！你今天午饭点什么？"
+          ],
+          [
+            "Penso di prendere un piatto di pasta al pesto e un'insalata mista.",
+            "我打算要一份青酱意面和一份综合沙拉。"
+          ],
+          [
+            "A me invece non piace molto il pesto: preferisco il risotto allo zafferano.",
+            "而我不太喜欢青酱：我更喜欢藏红花烩饭。"
+          ],
+          [
+            "Buonissimo! È il piatto tipico di Milano, ti piacciono i piatti cremosi?",
+            "超好吃！这是米兰特色菜，你喜欢奶油口感的菜吗？"
+          ],
+          [
+            "Sì, mi piacciono moltissimo! Però qualche volta mi manca la cucina cinese.",
+            "是的，我非常喜欢！不过有时候我想念中餐。"
+          ],
+          [
+            "Ti capisco bene! Quali piatti di casa ti mancano di più?",
+            "我非常理解你！你最想念家乡的哪些菜？"
+          ],
+          [
+            "Mi mancano i ravioli fatti a mano e le zuppe calde di mia madre.",
+            "我想念手工饺子和我妈妈做的热汤。"
+          ],
+          [
+            "Allora sabato cuciniamo insieme! Io porto il vino e un dolce al caffè.",
+            "那周六我们一起做饭吧！我带葡萄酒和一份咖啡甜点。"
+          ],
+          [
+            "Che bella idea! Posso avere intanto una bottiglia d'acqua naturale?",
+            "真棒的主意！那现在我可以先要一瓶不带气的矿泉水吗？"
+          ],
+          [
+            "Certo, prendiamo anche due bicchieri e sediamoci lì vicino alla finestra.",
+            "当然，我们再拿两个杯子，坐那边窗边吧。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "Che fame!",
+            "pos": "感叹句",
+            "zh": "好饿啊！",
+            "form": "che + 无冠词名词（表强烈感叹）",
+            "usage": "Che sete! 好渴！；Che caldo! 好热！；Che bella idea! 真棒的主意！"
+          },
+          {
+            "word": "penso di + 不定式",
+            "pos": "动词结构",
+            "zh": "我打算……；我想……",
+            "form": "pensare di + 动词原形（主语相同时）",
+            "usage": "Penso di prendere una pizza. 我打算点个披萨。"
+          },
+          {
+            "word": "mi piace / mi piacciono",
+            "pos": "特殊动词",
+            "zh": "我喜欢（单数 / 复数）",
+            "form": "被喜欢的东西是主语：单数或原形用 piace，复数用 piacciono",
+            "usage": "Non mi piace il pesto. / Mi piacciono i piatti cremosi."
+          },
+          {
+            "word": "mi manca / mi mancano",
+            "pos": "特殊动词",
+            "zh": "我想念 / 缺少（单数 / 复数）",
+            "form": "语法和 piacere 完全一致",
+            "usage": "Mi manca la cucina cinese. / Mi mancano i ravioli."
+          },
+          {
+            "word": "fatti a mano",
+            "pos": "过去分词短语",
+            "zh": "手工做的",
+            "form": "fatto 随 ravioli(阳复) 变 fatti",
+            "usage": "pasta fatta a mano 手工意面；ravioli fatti a mano 手工饺子"
+          },
+          {
+            "word": "acqua naturale / frizzante",
+            "pos": "餐饮高频词",
+            "zh": "不带气矿泉水 / 气泡水",
+            "form": "在意大利餐厅必被问的二选一",
+            "usage": "Una bottiglia d'acqua naturale, per favore."
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "A me (invece) piace / non piace + 单数；piacciono + 复数",
+            "inText": "A me invece non piace molto il pesto. / Sì, mi piacciono moltissimo!",
+            "explain": "对比「我喜欢 vs 你喜欢」时用重读形式 A me / A te，不可与 mi / ti 同时叠用（不能说 A me mi piace）。",
+            "examples": [
+              "A me piace il caffè amaro, a te? 我喜欢黑咖啡，你呢？",
+              "A noi piacciono i dolci italiani. 我们喜欢意大利甜点。"
+            ]
+          },
+          {
+            "pattern": "mi manca + 单数 / mi mancano + 复数",
+            "inText": "Mi manca la cucina cinese. / Mi mancano i ravioli fatti a mano.",
+            "explain": "口语考试谈留学生活必用：想念人、家乡菜或某物，动词按「被想念的对象」定单复数。",
+            "examples": [
+              "Mi manca la mia famiglia. 我想念我的家人。",
+              "Mi mancano i miei amici di Shanghai. 我想念上海的朋友们。"
+            ]
+          },
+          {
+            "pattern": "Posso avere… / Vorrei…（礼貌点单）",
+            "inText": "Posso avere intanto una bottiglia d'acqua naturale?",
+            "explain": "点单或要东西时避免直接用 Voglio（太生硬），改用 Vorrei 或 Posso avere。",
+            "examples": [
+              "Vorrei un cappuccino senza zucchero. 我想要一杯无糖卡布奇诺。",
+              "Posso avere il conto, per favore? 请问可以结账吗？"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Che cosa preferisce il secondo studente al posto del pesto?",
+            "第二位学生比起青酱更喜欢什么？",
+            [
+              "La pizza margherita.",
+              "Il risotto allo zafferano.",
+              "La carne alla griglia."
+            ],
+            1,
+            "文中说：preferisco il risotto allo zafferano。"
+          ],
+          [
+            "Quali piatti di casa gli mancano di più?",
+            "他最想念家乡的哪些食物？",
+            [
+              "Il riso fritto e il tè verde.",
+              "I ravioli fatti a mano e le zuppe calde di sua madre.",
+              "I panini e la frutta."
+            ],
+            1,
+            "文中说：Mi mancano i ravioli fatti a mano e le zuppe calde di mia madre。"
+          ]
+        ]
       }
     ]
   },
@@ -2510,6 +3383,149 @@ const READING = [
             "笔袋 / 橡皮 / 马克笔（文具名词）"
           ]
         ]
+      },
+      {
+        "id": "u7-mercato",
+        "title": "Al mercato rionale con i coinquilini",
+        "zh": "和室友逛社区露天市场",
+        "kind": "口语情景",
+        "level": "A1",
+        "audio": "audio/r/u7-mercato.m4a",
+        "s": [
+          [
+            "Il sabato mattina andiamo sempre al mercato del nostro quartiere.",
+            "周六早上我们总是去我们街区的露天市场。"
+          ],
+          [
+            "Ci andiamo presto, perché verso le nove la frutta e la verdura sono freschissime.",
+            "我们去得很早，因为九点左右水果和蔬菜最新鲜。"
+          ],
+          [
+            "Prima ci fermiamo al banco del fruttivendolo per comprare delle mele e delle arance.",
+            "我们先在水果摊停下，买一些苹果和橙子。"
+          ],
+          [
+            "Prendiamo anche mezzo chilo di pomodori maturi e un po' di basilico profumato.",
+            "我们还买半公斤熟番茄和一点清香的罗勒。"
+          ],
+          [
+            "Poi passiamo dal panettiere: il loro pane integrale è caldo e croccante.",
+            "然后我们去面包摊：他们家的全麦面包热乎又酥脆。"
+          ],
+          [
+            "Io compro dello yogurt, della marmellata di fragole e del formaggio per la nostra colazione.",
+            "我买了一些酸奶、草莓果酱和奶酪，留着做我们的早餐。"
+          ],
+          [
+            "Il mio coinquilino invece preferisce comprare del pesce fresco per cucinare la sera.",
+            "而我的室友更喜欢买新鲜的鱼，晚上做菜用。"
+          ],
+          [
+            "Alla fine finiamo la spesa in meno di un'ora e spendiamo molto meno che al supermercato.",
+            "最后我们不到一小时就买完菜，花得比在超市少得多。"
+          ],
+          [
+            "Quando torniamo a casa, puliamo le verdure e prepariamo un grande pranzo insieme.",
+            "回到家后，我们洗好蔬菜，一起做一顿丰盛的午饭。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "ci andiamo",
+            "pos": "地点代词 ci",
+            "zh": "我们去那里",
+            "form": "ci 代替前文提过的地点（al mercato）",
+            "usage": "Vai spesso al mercato? Sì, ci vado ogni sabato."
+          },
+          {
+            "word": "delle mele / dello yogurt / del formaggio",
+            "pos": "部分冠词",
+            "zh": "一些苹果 / 一些酸奶 / 一些奶酪",
+            "form": "di + 定冠词，表不定量「一些」",
+            "usage": "compro del pane, della frutta, degli spinaci"
+          },
+          {
+            "word": "mezzo chilo di",
+            "pos": "数量表达",
+            "zh": "半公斤……",
+            "form": "mezzo/a + 单位 + di + 无冠词名词",
+            "usage": "due etti di prosciutto 200克火腿；un litro di latte 一升牛奶"
+          },
+          {
+            "word": "freschissime",
+            "pos": "绝对最高级",
+            "zh": "极其新鲜的",
+            "form": "fresco → freschissimo（注意加 h 保硬音，随阴复变 -e）",
+            "usage": "verdure freschissime 超级新鲜的蔬菜"
+          },
+          {
+            "word": "il loro pane",
+            "pos": "物主形容词",
+            "zh": "他们的面包",
+            "form": "loro 永远不变形，且前面必须带定冠词",
+            "usage": "la loro casa, i loro amici"
+          },
+          {
+            "word": "puliamo",
+            "pos": "动词(-isc-)",
+            "zh": "我们打扫/清洗",
+            "form": "pulire 是 -isc- 动词，但 noi/voi 不加 -isc-（io pulisco, noi puliamo）",
+            "usage": "pulire le verdure 洗菜；pulire la casa 打扫屋子"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "部分冠词 del / dello / della / dell' / dei / degli / delle",
+            "inText": "Compro dello yogurt, della marmellata di fragole e del formaggio.",
+            "explain": "表示不可数名词的「一点/一些」或复数名词的「几个/一些」，变形规则与缩合介词 di+定冠词完全一样。",
+            "examples": [
+              "Prendo del caffè e dei biscotti. 我拿点咖啡和几块饼干。",
+              "Compriamo dell'olio d'oliva. 我们买点橄榄油。"
+            ]
+          },
+          {
+            "pattern": "ci 代地点（代替 a / in / da + 地点）",
+            "inText": "Andiamo sempre al mercato. Ci andiamo presto.",
+            "explain": "避免重复说 al mercato，把地点换成 ci 放在变位动词前面，是意大利语地道连贯的关键。",
+            "examples": [
+              "Conosci Roma? Sì, ci vado spesso. 你了解罗马吗？是的，我常去那里。",
+              "Quando vai in biblioteca? Ci vado domani. 你什么时候去图书馆？我明天去。"
+            ]
+          },
+          {
+            "pattern": "物主形容词 + 定冠词（il nostro / la nostra / il loro）",
+            "inText": "Al mercato del nostro quartiere; per la nostra colazione.",
+            "explain": "意大利语物主形容词前面几乎总要加定冠词（仅单数近亲称谓例外，如 mio fratello）。",
+            "examples": [
+              "La mia stanza è luminosa. 我的房间很亮堂。",
+              "I nostri professori sono gentili. 我们的教授们很友善。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Perché vanno al mercato presto il sabato mattina?",
+            "为什么他们周六一早就去市场？",
+            [
+              "Perché il mercato chiude alle nove.",
+              "Perché verso le nove la frutta e la verdura sono freschissime.",
+              "Perché vogliono incontrare il professore."
+            ],
+            1,
+            "文中说：Ci andiamo presto, perché verso le nove la frutta e la verdura sono freschissime。"
+          ],
+          [
+            "Qual è un vantaggio del mercato rispetto al supermercato?",
+            "和超市相比，市场有什么优点？",
+            [
+              "È aperto tutta la notte.",
+              "Spendono molto meno che al supermercato.",
+              "Non devono camminare."
+            ],
+            1,
+            "文中说：spendiamo molto meno che al supermercato。"
+          ]
+        ]
       }
     ]
   },
@@ -2845,6 +3861,153 @@ const READING = [
           [
             "da bere / da mangiare",
             "喝的东西 / 吃的东西（介词短语）"
+          ]
+        ]
+      },
+      {
+        "id": "u8-biblioteca",
+        "title": "In biblioteca: organizzare un lavoro di gruppo",
+        "zh": "在图书馆：安排小组作业",
+        "kind": "实战对话",
+        "level": "A1",
+        "audio": "audio/r/u8-biblioteca.m4a",
+        "s": [
+          [
+            "Ragazzi, dobbiamo finire la presentazione di marketing entro venerdì!",
+            "同学们，我们必须在周五前完成市场营销的展示！"
+          ],
+          [
+            "Hai ragione. Qui al secondo piano ci sono delle sale studio libere?",
+            "你说得对。二楼这边有空着的自习室吗？"
+          ],
+          [
+            "Sì, in fondo al corridoio c'è una sala grande con una lavagna e sei sedie.",
+            "有，走廊尽头有一间大自习室，里面有一块白板和六把椅子。"
+          ],
+          [
+            "Benissimo! Prima però devo stampare le slide: sapete dov'è la stampante?",
+            "太好了！不过我得先打印幻灯片：你们知道打印机在哪里吗？"
+          ],
+          [
+            "Sì, c'è una stampante al piano terra, proprio accanto all'ingresso.",
+            "知道，一楼有一台打印机，就在入口旁边。"
+          ],
+          [
+            "Perfetto. Scusa Marco, puoi venire con me? Non so usare bene questa macchina.",
+            "太好了。马可不好意思，你能跟我一起去吗？我不太会用这台机器。"
+          ],
+          [
+            "Certo, posso aiutarti subito! Anna, tu invece puoi preparare i grafici?",
+            "当然，我可以马上帮你！安娜，那你能准备图表吗？"
+          ],
+          [
+            "Volentieri, so usare Excel molto bene, quindi li preparo in mezz'ora.",
+            "很乐意，我很会用 Excel，所以我半小时就能做好。"
+          ],
+          [
+            "Grazie! Dopo vogliamo fare una pausa e prendere un caffè al bar?",
+            "谢谢！之后我们想休息一下去咖啡馆喝杯咖啡吗？"
+          ],
+          [
+            "Sì, ottima idea! Ma prima dobbiamo controllare tutti i dati con attenzione.",
+            "好主意！不过我们得先仔细核对所有数据。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "entro venerdì",
+            "pos": "时间介词",
+            "zh": "在周五之前（截止）",
+            "form": "entro + 日期/时间点",
+            "usage": "consegnare il lavoro entro lunedì 周一前交作业"
+          },
+          {
+            "word": "piano terra / secondo piano",
+            "pos": "楼层表达",
+            "zh": "一楼（底层）/ 三楼（欧洲二层）",
+            "form": "意大利一楼叫 piano terra，primo piano 是中国二楼",
+            "usage": "la stampante è al piano terra 打印机在一楼"
+          },
+          {
+            "word": "sapete / so usare",
+            "pos": "动词 sapere",
+            "zh": "知道 / 会（技能）",
+            "form": "sapere + 疑问句表「知道」；sapere + 不定式表「会某技能」",
+            "usage": "So usare Excel. 我会用 Excel。/ Sai dov'è? 你知道在哪吗？"
+          },
+          {
+            "word": "posso aiutarti",
+            "pos": "情态动词+代词",
+            "zh": "我能帮你",
+            "form": "代词 ti 可贴在原形后（aiutarti）或放情态动词前（ti posso aiutare）",
+            "usage": "Puoi aiutarmi? = Mi puoi aiutare? 你能帮我吗？"
+          },
+          {
+            "word": "volentieri",
+            "pos": "副词",
+            "zh": "很乐意；非常愿意",
+            "form": "接受邀请或请求的高分礼貌回应",
+            "usage": "Vuoi un caffè? Sì, volentieri! 想喝咖啡吗？好啊，很乐意！"
+          },
+          {
+            "word": "c'è / ci sono",
+            "pos": "存在句型",
+            "zh": "有（单数 / 复数）",
+            "form": "单数名词用 c'è，复数名词用 ci sono",
+            "usage": "C'è una sala grande. / Ci sono delle sale libere."
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "dovere / potere / volere + 动词原形",
+            "inText": "Dobbiamo finire la presentazione. / Puoi venire con me? / Vogliamo fare una pausa?",
+            "explain": "三大情态动词后直接接动词原形（不加介词！）。口语里几乎每句话都会用到。",
+            "examples": [
+              "Devo studiare per l'esame. 我必须为考试学习。",
+              "Posso aprire la finestra? 我可以开窗吗？"
+            ]
+          },
+          {
+            "pattern": "sapere + 不定式（会某种技能） vs potere + 不定式（客观上可以）",
+            "inText": "Non so usare bene questa macchina. / So usare Excel molto bene.",
+            "explain": "考试高频区分：「会游泳/会做饭/会用软件」用 sapere，不用 potere；potere 表允许或客观条件允许。",
+            "examples": [
+              "Sai nuotare? 你会游泳吗？",
+              "Oggi non posso uscire perché piove. 今天因为下雨我不能出门。"
+            ]
+          },
+          {
+            "pattern": "C'è + 单数 / Ci sono + 复数（表某地存在）",
+            "inText": "Qui al secondo piano ci sono delle sale studio libere? Sì, c'è una sala grande.",
+            "explain": "说「某处有某物」绝对不能用 ha，必须用 c'è / ci sono。",
+            "examples": [
+              "In biblioteca c'è molto silenzio. 图书馆里很安静。",
+              "Sul tavolo ci sono due libri. 桌子上有两本书。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Dove si trova la stampante?",
+            "打印机在哪里？",
+            [
+              "Al secondo piano.",
+              "Al piano terra, accanto all'ingresso.",
+              "Fuori dalla biblioteca."
+            ],
+            1,
+            "文中说：c'è una stampante al piano terra, proprio accanto all'ingresso。"
+          ],
+          [
+            "Che cosa fa Anna per il lavoro di gruppo?",
+            "安娜为小组作业做什么？",
+            [
+              "Stampa le slide.",
+              "Prepara i grafici con Excel.",
+              "Compra il caffè."
+            ],
+            1,
+            "安娜说：so usare Excel molto bene, quindi li preparo in mezz'ora。"
           ]
         ]
       }
@@ -3185,6 +4348,153 @@ const READING = [
             "乘公交/火车/飞机/骑自行车（交通方式介词）"
           ]
         ]
+      },
+      {
+        "id": "u9-metro",
+        "title": "Come arrivare alla stazione Centrale con i mezzi",
+        "zh": "坐公共交通怎么去米兰中央车站",
+        "kind": "口语情景",
+        "level": "A2",
+        "audio": "audio/r/u9-metro.m4a",
+        "s": [
+          [
+            "Scusi, mi sono perso! Mi può dire come arrivare alla stazione Centrale?",
+            "打扰一下，我迷路了！您能告诉我怎么去中央车站吗？"
+          ],
+          [
+            "Non si preoccupi, è molto semplice con la metropolitana.",
+            "别担心，坐地铁非常简单。"
+          ],
+          [
+            "Prima vada sempre dritto per questa strada fino al semaforo grande.",
+            "您先沿着这条街一直往前走，走到大红绿灯那里。"
+          ],
+          [
+            "Al semaforo giri a sinistra e attraversi la piazza: vedrà subito l'ingresso della metro gialla.",
+            "在红绿灯向左转，穿过广场：您马上就能看到黄线地铁入口。"
+          ],
+          [
+            "Perfetto! E quale direzione devo prendere sulla linea gialla?",
+            "太好了！那我在黄线上应该坐哪个方向？"
+          ],
+          [
+            "Prenda il treno in direzione Comasina e scenda dopo cinque fermate, a Centrale.",
+            "坐往 Comasina 方向的车，坐五站后在 Centrale 站下车。"
+          ],
+          [
+            "Quanto costa il biglietto urbano? Posso pagarlo con la carta?",
+            "市内单程票多少钱？我可以用银行卡支付吗？"
+          ],
+          [
+            "Costa due euro e venti e vale novanta minuti: può pagare direttamente ai tornelli con la carta.",
+            "两欧二十，有效期九十分钟：您可以直接在闸机刷卡。"
+          ],
+          [
+            "E se invece volessi andare in autobus o in tram, ci metterei di più?",
+            "那如果我想坐公交车或电车去，会花更长时间吗？"
+          ],
+          [
+            "Sì, a quest'ora c'è traffico; la metro è sicuramente il mezzo più rapido e comodo.",
+            "是的，这个点很堵车；地铁肯定是最快最方便的交通工具。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "mi sono perso",
+            "pos": "反身近过去时",
+            "zh": "我迷路了",
+            "form": "perdersi（女生说 mi sono persa）",
+            "usage": "Scusi, mi sono perso! 不好意思，我迷路了！"
+          },
+          {
+            "word": "vada dritto / giri / attraversi",
+            "pos": "尊称 Lei 祈使式",
+            "zh": "请直走 / 请转弯 / 请穿过",
+            "form": "对陌生人指路用尊称 Lei 祈使式（区别于 tu：vai, gira, attraversa）",
+            "usage": "Giri a destra al secondo incrocio. 请在第二个路口右转。"
+          },
+          {
+            "word": "scenda",
+            "pos": "尊称祈使式",
+            "zh": "请下车",
+            "form": "scendere（tu: scendi; Lei: scenda），反义 salire（上车）",
+            "usage": "scendere alla fermata Duomo 在 Duomo 站下车"
+          },
+          {
+            "word": "vale novanta minuti",
+            "pos": "动词 valere",
+            "zh": "有效期 90 分钟",
+            "form": "valere（价值/有效）的第三人称单数",
+            "usage": "Il biglietto vale tutto il giorno. 这张票全天有效。"
+          },
+          {
+            "word": "ci metterei di più",
+            "pos": "固定动词 metterci",
+            "zh": "我会花更长时间",
+            "form": "metterci = 花费（时间），ci metto dieci minuti 我花十分钟",
+            "usage": "Quanto tempo ci metti ad arrivare? 你到那要花多久？"
+          },
+          {
+            "word": "il mezzo più rapido",
+            "pos": "最高级",
+            "zh": "最快的交通工具",
+            "form": "il + 名词 + più + 形容词",
+            "usage": "i mezzi pubblici 公共交通工具"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "Mi può dire come arrivare a…?",
+            "inText": "Mi può dire come arrivare alla stazione Centrale?",
+            "explain": "最地道礼貌的问路句型，尊称用 Mi può dire，平辈用 Mi puoi dire。",
+            "examples": [
+              "Mi può dire dov'è la fermata del tram? 您能告诉我电车站在哪吗？",
+              "Sai come arrivare al museo? 你知道怎么去博物馆吗？"
+            ]
+          },
+          {
+            "pattern": "in + 交通工具（无冠词）vs a piedi",
+            "inText": "Se volessi andare in autobus o in tram / con la metropolitana.",
+            "explain": "「坐某种交通工具」用 in + 无冠词名词（in treno, in metro, in autobus, in aereo, in bici），但「步行」永远是 a piedi。",
+            "examples": [
+              "Vado all'università in tram o a piedi. 我坐电车或走路去大学。",
+              "Viaggio spesso in treno in Italia. 我在意大利常坐火车旅行。"
+            ]
+          },
+          {
+            "pattern": "指路三连：dritto → girare a destra/sinistra → attraversare",
+            "inText": "Vada sempre dritto fino al semaforo, giri a sinistra e attraversi la piazza.",
+            "explain": "口语考试常考「给游客指路」，记住直走、转弯、穿过广场/马路、第几站下车这四个动作。",
+            "examples": [
+              "Vai dritto e poi gira a destra. 直走然后右转。",
+              "Scendi alla terza fermata. 在第三站下车。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Dopo quante fermate bisogna scendere per la stazione Centrale?",
+            "坐几站后需要在中央车站下车？",
+            [
+              "Dopo tre fermate.",
+              "Dopo cinque fermate.",
+              "Alla prima fermata."
+            ],
+            1,
+            "文中说：scenda dopo cinque fermate, a Centrale。"
+          ],
+          [
+            "Perché la metropolitana è consigliata rispetto all'autobus?",
+            "为什么比公交车更推荐坐地铁？",
+            [
+              "Perché la metro è gratuita.",
+              "Perché a quest'ora c'è traffico e la metro è più rapida.",
+              "Perché non ci sono autobus."
+            ],
+            1,
+            "文中说：a quest'ora c'è traffico; la metro è sicuramente il mezzo più rapido e comodo。"
+          ]
+        ]
       }
     ]
   },
@@ -3510,6 +4820,153 @@ const READING = [
           [
             "terzo / quinto",
             "第三 / 第五（序数词）"
+          ]
+        ]
+      },
+      {
+        "id": "u10-stanza",
+        "title": "Cercare una stanza in affitto a Milano",
+        "zh": "在米兰找合租房间：格局、家具与房租",
+        "kind": "实战对话",
+        "level": "A2",
+        "audio": "audio/r/u10-stanza.m4a",
+        "s": [
+          [
+            "Buongiorno! Chiamo per l'annuncio della stanza singola vicino a Porta Romana.",
+            "你好！我打电话是问 Porta Romana 附近那个单间广告的。"
+          ],
+          [
+            "Buongiorno! Sì, la stanza è ancora libera dal primo settembre.",
+            "你好！是的，这个房间从九月一日起还空着。"
+          ],
+          [
+            "Mi può descrivere com'è l'appartamento e a che piano si trova?",
+            "您能给我介绍一下公寓怎么样、在几楼吗？"
+          ],
+          [
+            "L'appartamento è al terzo piano con ascensore: ha un corridoio lungo, una cucina grande e due bagni.",
+            "公寓在四楼（意语三层）有电梯：有一条长走廊、一个大厨房和两个卫生间。"
+          ],
+          [
+            "La stanza invece è luminosa? Che mobili ci sono dentro?",
+            "那房间采光好吗？里面有哪些家具？"
+          ],
+          [
+            "È molto luminosa perché ha una grande finestra sul giardino interno.",
+            "采光非常好，因为有一扇面向内院的大窗户。"
+          ],
+          [
+            "Dentro ci sono un letto matrimoniale, una scrivania con la sedia, un armadio spazioso e uno specchio.",
+            "里面有一张双人床、一张带椅子的书桌、一个宽敞的衣柜和一面镜子。"
+          ],
+          [
+            "Quanto costa l'affitto al mese? Le spese sono incluse?",
+            "每月房租多少钱？水电物业费包含在内吗？"
+          ],
+          [
+            "L'affitto è di seicentocinquanta euro al mese, più ottanta euro per la luce, il gas e il Wi-Fi.",
+            "房租每月六百五十欧元，另加八十欧元电费、燃气和网络费。"
+          ],
+          [
+            "Perfetto! Posso venire a vederla domani pomeriggio, dalle quattro alle cinque?",
+            "太好了！我明天下午四点到五点之间能来看房吗？"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "stanza singola / doppia",
+            "pos": "租房高频词",
+            "zh": "单人间 / 双人间",
+            "form": "阴性名词",
+            "usage": "cerco una stanza singola in affitto 我在找合租单间"
+          },
+          {
+            "word": "al terzo piano",
+            "pos": "序数词+楼层",
+            "zh": "在三层（中国四楼）",
+            "form": "primo, secondo, terzo, quarto, quinto…",
+            "usage": "abito al secondo piano con ascensore 我住二层（带电梯）"
+          },
+          {
+            "word": "luminosa",
+            "pos": "形容词",
+            "zh": "采光好的；明亮的",
+            "form": "阳单 luminoso，阴单 luminosa",
+            "usage": "una stanza molto luminosa 采光很好的房间"
+          },
+          {
+            "word": "armadio / scrivania / specchio",
+            "pos": "家具名词",
+            "zh": "衣柜 / 书桌 / 镜子",
+            "form": "l'armadio(阳), la scrivania(阴), lo specchio(阳)",
+            "usage": "Nella mia camera c'è una scrivania sotto la finestra."
+          },
+          {
+            "word": "l'affitto al mese",
+            "pos": "租房词组",
+            "zh": "月租",
+            "form": "al mese = 每月；all'anno = 每年",
+            "usage": "pagare l'affitto il primo del mese 每月一号交房租"
+          },
+          {
+            "word": "dalle quattro alle cinque",
+            "pos": "时间段",
+            "zh": "从四点到五点",
+            "form": "dalle + 复数钟点 + alle + 复数钟点（一点用 dall'una）",
+            "usage": "Il negozio è aperto dalle nove alle venti."
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "dalle + 钟点 + alle + 钟点（从几点到几点）",
+            "inText": "Posso venire a vederla domani pomeriggio, dalle quattro alle cinque?",
+            "explain": "表达时间区间时，钟点是阴性复数（le ore），所以 da+le=dalle，a+le=alle；唯有 1 点用 dall'una / all'una。",
+            "examples": [
+              "Ho lezione dalle otto e mezzo alle dieci. 我八点半到十点有课。",
+              "La biblioteca è aperta dalle nove alle ventidue. 图书馆九点开到二十二点。"
+            ]
+          },
+          {
+            "pattern": "序数词：il primo, il secondo, il terzo…",
+            "inText": "La stanza è libera dal primo settembre. / L'appartamento è al terzo piano.",
+            "explain": "每月 1 号必须用序数词 il primo（其余日期用基数词 il due, il tre…）；楼层全部用序数词。",
+            "examples": [
+              "Il primo ottobre comincia il semestre. 十月一号新学期开始。",
+              "Abito al quarto piano senza ascensore. 我住五楼（意语四层），没电梯。"
+            ]
+          },
+          {
+            "pattern": "L'affitto è di + 数字 + euro al mese",
+            "inText": "L'affitto è di seicentocinquanta euro al mese.",
+            "explain": "说大数字价格和租房费用是口语常考话题，记住 euro 复数不变（永远是 euro，不加 i）。",
+            "examples": [
+              "Questo tavolo costa centoventi euro. 这张桌子一百二十欧。",
+              "Spendo circa trecento euro al mese per la spesa. 我每月买菜大约花三百欧。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Perché la stanza è molto luminosa?",
+            "为什么房间采光很好？",
+            [
+              "Perché ha due lampade grandi.",
+              "Perché ha una grande finestra sul giardino interno.",
+              "Perché è all'ultimo piano."
+            ],
+            1,
+            "文中说：È molto luminosa perché ha una grande finestra sul giardino interno。"
+          ],
+          [
+            "Quanto si paga in totale al mese (affitto + spese)?",
+            "房租加杂费每月一共付多少钱？",
+            [
+              "650 euro.",
+              "730 euro.",
+              "570 euro."
+            ],
+            1,
+            "房租 650 欧 + 杂费 80 欧 = 730 欧。"
           ]
         ]
       }
@@ -3842,6 +5299,153 @@ const READING = [
             "毯子被子 / 枕头 / 小香皂（客房用品）"
           ]
         ]
+      },
+      {
+        "id": "u11-checkin",
+        "title": "Check-in e richieste alla reception dell'albergo",
+        "zh": "酒店前台办理入住与礼貌沟通",
+        "kind": "实战对话",
+        "level": "A2",
+        "audio": "audio/r/u11-checkin.m4a",
+        "s": [
+          [
+            "Buonasera! Ho una prenotazione a nome Liu per tre notti.",
+            "晚上好！我有一个以刘姓预订的三晚房间。"
+          ],
+          [
+            "Buonasera, benvenuto! Mi può dare il passaporto, per favore?",
+            "晚上好，欢迎光临！请问能给我一下您的护照吗？"
+          ],
+          [
+            "Ecco a Lei. La colazione a buffet è inclusa nel prezzo?",
+            "给您。自助早餐包含在房费里吗？"
+          ],
+          [
+            "Sì, è inclusa e viene servita al piano terra dalle sette alle dieci.",
+            "是的，包含在内，早上七点到十点在一楼供应。"
+          ],
+          [
+            "Perfetto! La camera ha il riscaldamento autonomo e una connessione Wi-Fi veloce?",
+            "太好了！房间里有独立暖气和高速无线网吗？"
+          ],
+          [
+            "Certo, il termosifone è già acceso e la password del Wi-Fi è scritta sulla chiave.",
+            "当然，暖气片已经开着了，Wi-Fi 密码写在房卡上。"
+          ],
+          [
+            "Un'ultima domanda: posso avere un cuscino in più e degli asciugamani puliti?",
+            "最后一个问题：我能再要一个枕头和几条干净毛巾吗？"
+          ],
+          [
+            "Senz'altro, li mando subito nella Sua camera, la numero duecentoquattro.",
+            "没问题，我马上让人送到您房间，204 号房。"
+          ],
+          [
+            "E a che ora bisogna fare il check-out l'ultimo giorno? Posso lasciare la valigia qui?",
+            "那最后一天几点退房？我可以把行李箱寄存在这里吗？"
+          ],
+          [
+            "Il check-out è entro le undici, ma il deposito bagagli è gratuito fino a sera.",
+            "退房是在十一点之前，不过行李寄存到晚上都是免费的。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "a nome + 姓氏",
+            "pos": "预订表达",
+            "zh": "以……的名义预订",
+            "form": "a nome Rossi / Liu",
+            "usage": "Ho prenotato un tavolo a nome Lin. 我用林的名字订了桌。"
+          },
+          {
+            "word": "inclusa nel prezzo",
+            "pos": "形容词短语",
+            "zh": "包含在价格里",
+            "form": "incluso/a/i/e 随名词性数变",
+            "usage": "Le tasse sono incluse? 税费包含在内吗？"
+          },
+          {
+            "word": "termosifone / riscaldamento",
+            "pos": "酒店设施词",
+            "zh": "暖气片 / 供暖系统",
+            "form": "阳性名词；同义词 calorifero",
+            "usage": "Il termosifone non funziona. 暖气片坏了。"
+          },
+          {
+            "word": "un cuscino in più",
+            "pos": "数量短语",
+            "zh": "多一个枕头",
+            "form": "名词 + in più（额外多一个）",
+            "usage": "posso avere una coperta in più? 能多要一条毯子吗？"
+          },
+          {
+            "word": "senz'altro",
+            "pos": "礼貌回应",
+            "zh": "当然；没问题",
+            "form": "比 certo 更正式礼貌的酒店/职场用语",
+            "usage": "Può chiamarmi un taxi? Senz'altro!"
+          },
+          {
+            "word": "deposito bagagli",
+            "pos": "酒店词汇",
+            "zh": "行李寄存处",
+            "form": "阳性单数",
+            "usage": "lasciare le valigie al deposito bagagli 把行李存寄存处"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "Ho una prenotazione a nome… per + 天数",
+            "inText": "Ho una prenotazione a nome Liu per tre notti.",
+            "explain": "办理入住或餐厅就座的黄金开场白。",
+            "examples": [
+              "Ho una prenotazione a nome Marco per due persone. 我以马可的名义订了两人位。",
+              "Vorrei prenotare una camera doppia per due notti. 我想订一间双人间住两晚。"
+            ]
+          },
+          {
+            "pattern": "Posso avere + 名词 + in più?",
+            "inText": "Posso avere un cuscino in più e degli asciugamani puliti?",
+            "explain": "向酒店或房东礼貌提出额外需求，既客气又准确。",
+            "examples": [
+              "Posso avere una chiave in più? 我能多要一把钥匙吗？",
+              "Possiamo avere una sedia in più? 我们能多要一把椅子吗？"
+            ]
+          },
+          {
+            "pattern": "bisogna + 动词原形（需要/必须……）",
+            "inText": "A che ora bisogna fare il check-out l'ultimo giorno?",
+            "explain": "非人称动词 bisogna 后直接接原形，表示客观规定「需要做某事」，比 devo 更客观。",
+            "examples": [
+              "Bisogna prenotare in anticipo. 需要提前预订。",
+              "Qui bisogna parlare a bassa voce. 这里需要小声说话。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Dove si trova la password del Wi-Fi?",
+            "Wi-Fi 密码写在哪里？",
+            [
+              "Sul menu della colazione.",
+              "Sulla chiave della camera.",
+              "Vicino all'ascensore."
+            ],
+            1,
+            "前台说：la password del Wi-Fi è scritta sulla chiave。"
+          ],
+          [
+            "Che cosa può fare l'ospite dopo le undici l'ultimo giorno?",
+            "最后一天十一点退房后，客人可以做什么？",
+            [
+              "Deve pagare una notte in più.",
+              "Può lasciare la valigia al deposito bagagli gratis fino a sera.",
+              "Non può entrare in albergo."
+            ],
+            1,
+            "前台说：il deposito bagagli è gratuito fino a sera。"
+          ]
+        ]
       }
     ]
   },
@@ -4161,6 +5765,149 @@ const READING = [
           [
             "sciare / nuotare / ballare / passeggiare",
             "滑雪 / 游泳 / 跳舞 / 散步（休闲动词群）"
+          ]
+        ]
+      },
+      {
+        "id": "u12-palestra",
+        "title": "Tempo libero, danza e buone abitudini",
+        "zh": "课余爱好、现代舞与健康作息",
+        "kind": "拓展精读",
+        "level": "A2",
+        "audio": "audio/r/u12-palestra.m4a",
+        "s": [
+          [
+            "Durante la settimana mi sveglio quasi sempre alle sette e mi alzo subito.",
+            "工作日我几乎总是七点醒来，然后马上起床。"
+          ],
+          [
+            "Mi lavo la faccia, mi vesto velocemente e preparo una colazione leggera.",
+            "我洗脸、迅速穿好衣服，准备一份清淡的早餐。"
+          ],
+          [
+            "Non salto mai la colazione perché mi serve energia per le lezioni del mattino.",
+            "我从不跳过早餐，因为上午上课需要能量。"
+          ],
+          [
+            "Due volte alla settimana, il martedì e il giovedì sera, mi alleno al club di danza moderna dell'università.",
+            "每周两次，周二和周四晚上，我在学校的现代舞社团训练。"
+          ],
+          [
+            "Prima di ballare ci riscaldiamo per quindici minuti e ascoltiamo musica ritmata.",
+            "跳舞前我们热身十五分钟，听着有节奏感的音乐。"
+          ],
+          [
+            "Mi diverto moltissimo con i miei amici e dimentico subito lo stress degli esami.",
+            "我和朋友们玩得非常开心，立刻忘掉考试压力。"
+          ],
+          [
+            "Nel tempo libero mi piace anche passeggiare al parco, ascoltare musica o suonare un po' la chitarra.",
+            "空闲时间我也喜欢去公园散步、听音乐或者弹一会儿吉他。"
+          ],
+          [
+            "In inverno invece vado spesso a sciare in montagna con i miei compagni di casa.",
+            "而到了冬天，我经常和室友们一起去山上滑雪。"
+          ],
+          [
+            "La sera mi rilasso con una tisana calda e di solito mi addormento prima di mezzanotte.",
+            "晚上我喝杯热草本茶放松一下，通常午夜前就能入睡。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "mi sveglio / mi alzo",
+            "pos": "反身动词",
+            "zh": "我醒来 / 我起床",
+            "form": "svegliarsi / alzarsi，代词 mi/ti/si/ci/vi/si 放动词前",
+            "usage": "Mi sveglio alle sette ma mi alzo alle sette e un quarto."
+          },
+          {
+            "word": "mi lavo la faccia",
+            "pos": "反身+身体部位",
+            "zh": "我洗脸",
+            "form": "反身动词后身体部位用定冠词（不用 mio/mia）",
+            "usage": "mi lavo i denti 我刷牙；mi pettino i capelli 我梳头"
+          },
+          {
+            "word": "mi alleno",
+            "pos": "反身动词",
+            "zh": "我训练/锻炼",
+            "form": "allenarsi（io mi alleno, noi ci alleniamo）",
+            "usage": "mi alleno tre volte alla settimana 我每周锻炼三次"
+          },
+          {
+            "word": "suonare la chitarra",
+            "pos": "动词搭配",
+            "zh": "弹吉他",
+            "form": "乐器用 suonare + 定冠词；球类用 giocare a + 运动",
+            "usage": "suonare il pianoforte 弹钢琴；giocare a tennis 打网球"
+          },
+          {
+            "word": "andare a sciare",
+            "pos": "动词+a+原形",
+            "zh": "去滑雪",
+            "form": "andare a + 运动原形",
+            "usage": "andare a correre 去跑步；andare a nuotare 去游泳"
+          },
+          {
+            "word": "mi addormento",
+            "pos": "反身动词",
+            "zh": "我入睡",
+            "form": "addormentarsi（注意和 dormire 睡觉区分：前者是「睡着」的瞬间）",
+            "usage": "Mi addormento sempre subito. 我总是倒头就睡。"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "反身动词完整链条：svegliarsi → alzarsi → lavarsi → vestirsi → allenarsi → rilassarsi → addormentarsi",
+            "inText": "Mi sveglio alle sette, mi alzo subito, mi lavo la faccia e mi vesto velocemente.",
+            "explain": "口语考试必考题「描述你的一天（Descrivi la tua giornata tipo）」，用好这一串反身动词立刻拿高分！",
+            "examples": [
+              "A che ora ti svegli la domenica? 你周日几点醒？",
+              "La sera ci rilassiamo sul divano. 晚上我们在沙发上放松。"
+            ]
+          },
+          {
+            "pattern": "频率副词与表达：sempre / di solito / spesso / qualche volta / raramente / non… mai",
+            "inText": "Non salto mai la colazione. / Due volte alla settimana mi alleno.",
+            "explain": "注意否定词 mai 放在动词后时，动词前必须加 non（双重否定：Non vado mai…）。",
+            "examples": [
+              "Di solito studio in biblioteca. 我通常在图书馆学习。",
+              "Non bevo mai caffè dopo cena. 我晚饭后从不喝咖啡。"
+            ]
+          },
+          {
+            "pattern": "suonare + 乐器 vs giocare a + 球类运动",
+            "inText": "Mi piace suonare un po' la chitarra.",
+            "explain": "中文都说「玩/弹/打」，但意大利语严格区分：演奏乐器用 suonare，打球/玩游戏用 giocare a。",
+            "examples": [
+              "Gioco a calcio con gli amici. 我和朋友踢足球。",
+              "Suono il violino da cinque anni. 我拉小提琴五年了。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Quante volte alla settimana si allena al club di danza moderna?",
+            "他每周在现代舞社团训练几次？",
+            [
+              "Ogni giorno.",
+              "Due volte alla settimana, il martedì e il giovedì sera.",
+              "Solo la domenica."
+            ],
+            1,
+            "文中说：Due volte alla settimana, il martedì e il giovedì sera, mi alleno al club di danza moderna。"
+          ],
+          [
+            "Che cosa fa in inverno nel tempo libero?",
+            "冬天空闲时间他做什么？",
+            [
+              "Va al mare.",
+              "Va spesso a sciare in montagna con i compagni di casa.",
+              "Resta sempre in camera."
+            ],
+            1,
+            "文中说：In inverno invece vado spesso a sciare in montagna con i miei compagni di casa。"
           ]
         ]
       }
@@ -4489,6 +6236,149 @@ const READING = [
             "说 / 拿 / 看 / 读 / 写（五大高频不规则分词）"
           ]
         ]
+      },
+      {
+        "id": "u13-gita",
+        "title": "Una gita indimenticabile sul lago di Garda",
+        "zh": "加尔达湖难忘的一日游（近过去时实战）",
+        "kind": "拓展精读",
+        "level": "A2",
+        "audio": "audio/r/u13-gita.m4a",
+        "s": [
+          [
+            "Domenica scorsa sono andato sul lago di Garda con i miei due coinquilini.",
+            "上周日我和我的两个室友去了加尔达湖。"
+          ],
+          [
+            "Ci siamo alzati prestissimo, alle sei e mezzo, e abbiamo preso il treno da Milano Centrale.",
+            "我们起得超级早，六点半就起床了，从米兰中央车站坐火车出发。"
+          ],
+          [
+            "Siamo arrivati a Desenzano verso le otto e abbiamo fatto colazione vista lago.",
+            "我们八点左右到了代森扎诺，边看湖景边吃了早餐。"
+          ],
+          [
+            "Poi siamo saliti su un battello e siamo andati fino a Sirmione.",
+            "接着我们登上一艘游船，一直坐到了西尔米奥奈。"
+          ],
+          [
+            "Lì abbiamo visitato il castello antico, abbiamo scattato tantissime foto e abbiamo camminato nel centro storico.",
+            "在那里我们参观了古老的城堡，拍了好多照片，还在历史老城里散步。"
+          ],
+          [
+            "A pranzo ho mangiato del pesce di lago e ho bevuto un bicchiere di vino bianco locale.",
+            "午饭我吃了湖鱼，喝了一杯当地白葡萄酒。"
+          ],
+          [
+            "Nel pomeriggio il cielo si è chiuso un po', ma per fortuna non ha piovuto.",
+            "下午天有点阴了，不过幸好没有下雨。"
+          ],
+          [
+            "Prima di tornare abbiamo comprato un gelato artigianale e ci siamo seduti sulla riva.",
+            "回去前我们买了手工冰淇淋，坐在湖岸边。"
+          ],
+          [
+            "Siamo tornati a Milano stanchi ma felicissimi: ci siamo divertiti davvero tanto!",
+            "我们回到米兰时又累又开心：我们真的玩得太尽兴了！"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "ci siamo alzati / ci siamo divertiti",
+            "pos": "反身近过去时",
+            "zh": "我们起床了 / 我们玩得很开心",
+            "form": "所有反身动词近过去时一律用 essere，且过去分词必须与主语性数配合",
+            "usage": "Maria si è alzata presto. / Noi ci siamo divertiti."
+          },
+          {
+            "word": "siamo saliti",
+            "pos": "essere 助动词",
+            "zh": "我们登上了/上车了",
+            "form": "salire / scendere / andare / venire / arrivare / tornare 均用 essere",
+            "usage": "Sono salito sul treno. 我上了火车。"
+          },
+          {
+            "word": "abbiamo fatto / ho bevuto",
+            "pos": "不规则过去分词",
+            "zh": "我们做了 / 我喝了",
+            "form": "fare → fatto；bere → bevuto（高频不规则，必背！）",
+            "usage": "Ho fatto colazione. / Ho bevuto un caffè."
+          },
+          {
+            "word": "scattato",
+            "pos": "规则过去分词",
+            "zh": "拍（照）",
+            "form": "scattare foto = 拍照（比 fare foto 更地道）",
+            "usage": "Abbiamo scattato tante foto. 我们拍了很多照片。"
+          },
+          {
+            "word": "si è chiuso",
+            "pos": "反身近过去时",
+            "zh": "（天）阴下来了",
+            "form": "chiudere → chiuso（不规则过去分词）",
+            "usage": "Ho chiuso la porta. / Il cielo si è chiuso."
+          },
+          {
+            "word": "per fortuna",
+            "pos": "口语副词短语",
+            "zh": "幸好；幸运的是",
+            "form": "叙述过去经历时极好用的连接词",
+            "usage": "Per fortuna non ha piovuto! 幸好没下雨！"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "avere（不配合）vs essere（必须性数配合）",
+            "inText": "Siamo arrivati a Desenzano e abbiamo fatto colazione. / Siamo tornati stanchi ma felicissimi.",
+            "explain": "近过去时最大考点：用 avere 时分词默认 -o（abbiamo visitato）；用 essere（位移/状态变化/反身动词）时分词必须随主语变 -o/-a/-i/-e！",
+            "examples": [
+              "Giulia è andata a Roma. 朱莉娅去了罗马。",
+              "I ragazzi sono usciti presto. 男孩子们早早出门了。"
+            ]
+          },
+          {
+            "pattern": "反身动词近过去时 = 反身代词 + essere + 配合分词",
+            "inText": "Ci siamo alzati prestissimo e ci siamo seduti sulla riva.",
+            "explain": "口语考试里 90% 的学生会漏掉反身动词的 essere 或忘了分词配合，记住「反身必用 essere」！",
+            "examples": [
+              "Mi sono svegliato alle otto. 我八点醒的。",
+              "Ti sei divertita alla festa? 你在派对上玩得开心吗？"
+            ]
+          },
+          {
+            "pattern": "高频不规则过去分词记忆组",
+            "inText": "abbiamo preso (prendere) / abbiamo fatto (fare) / ho bevuto (bere) / si è chiuso (chiudere)",
+            "explain": "口语高频不规则分词必须脱口而出：fare→fatto, dire→detto, leggere→letto, scrivere→scritto, vedere→visto, aprire→aperto, prendere→preso, mettere→messo, venire→venuto, essere→stato。",
+            "examples": [
+              "Ho letto un bel libro. 我读了一本好书。",
+              "Ho visto i miei amici. 我见了我的朋友们。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Come sono arrivati a Sirmione da Desenzano?",
+            "他们是怎么从代森扎诺去西尔米奥奈的？",
+            [
+              "In autobus.",
+              "Con un battello sul lago.",
+              "A piedi."
+            ],
+            1,
+            "文中说：siamo saliti su un battello e siamo andati fino a Sirmione。"
+          ],
+          [
+            "Ha piovuto nel pomeriggio durante la gita?",
+            "郊游那天下午下雨了吗？",
+            [
+              "Sì, ha piovuto forte.",
+              "No, il cielo si è chiuso un po' ma per fortuna non ha piovuto.",
+              "Ha nevicato."
+            ],
+            1,
+            "文中说：il cielo si è chiuso un po', ma per fortuna non ha piovuto。"
+          ]
+        ]
       }
     ]
   },
@@ -4790,6 +6680,153 @@ const READING = [
             "你将需要……（将来时搭配）"
           ]
         ]
+      },
+      {
+        "id": "u14-esame",
+        "title": "Piani dopo gli esami e sogni per il futuro",
+        "zh": "考完试的计划与未来职业梦想",
+        "kind": "口语情景",
+        "level": "A2",
+        "audio": "audio/r/u14-esame.m4a",
+        "s": [
+          [
+            "Tra un mese finirà questo semestre: che cosa farai dopo gli esami?",
+            "一个月后这学期就要结束了：考完试你打算做什么？"
+          ],
+          [
+            "Appena finirò l'ultimo esame orale, partirò subito per un viaggio nel sud Italia.",
+            "一考完最后一场口试，我就马上出发去意大利南部旅行。"
+          ],
+          [
+            "Che bello! Dove andrai e con chi viaggerai?",
+            "真棒！你打算去哪儿，跟谁一起旅游？"
+          ],
+          [
+            "Andrò in Sicilia con i miei due coinquilini: visiteremo Palermo, Catania e Siracusa.",
+            "我会和我的两个室友去西西里：我们会游览巴勒莫、卡塔尼亚和锡拉库萨。"
+          ],
+          [
+            "Sicuramente mangerete benissimo e vedrete un mare splendido!",
+            "你们肯定会吃得超好，还会看到绝美的大海！"
+          ],
+          [
+            "Sì, non vedo l'ora! E dopo l'estate tornerai a Shanghai?",
+            "是的，我都迫不及待了！那夏天过后你会回上海吗？"
+          ],
+          [
+            "Sì, a settembre finirò lo scambio alla Bocconi e tornerò in Cina.",
+            "是的，九月我就结束在博科尼的交换，回中国。"
+          ],
+          [
+            "E per il lavoro, che cosa vorrai fare in futuro?",
+            "那工作方面，你未来想做什么？"
+          ],
+          [
+            "Cercherò un lavoro come product manager nel settore dell'intelligenza artificiale.",
+            "我会找一份人工智能领域的产品经理工作。"
+          ],
+          [
+            "Sarà una sfida impegnativa, ma sono sicuro che avrai grande successo!",
+            "这会是一个充满挑战的目标，但我相信你一定会大获成功的！"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "appena + 将来时",
+            "pos": "时间连词",
+            "zh": "一……就……",
+            "form": "意大利语中「一……就……」主从句都用将来时（不像英语从句用现在时）",
+            "usage": "Appena arriverò, ti chiamerò. 我一到就给你打电话。"
+          },
+          {
+            "word": "farai / andrai / vedrete / sarà / avrai",
+            "pos": "不规则将来时",
+            "zh": "你将做/将去/将看到/将是/将有",
+            "form": "词干缩短：fare→far-, andare→andr-, vedere→vedr-, essere→sar-, avere→avr-",
+            "usage": "Sarà bellissimo! 会超级棒的！/ Avrò più tempo. 我会有更多时间。"
+          },
+          {
+            "word": "cercherò",
+            "pos": "拼写变化将来时",
+            "zh": "我将寻找",
+            "form": "-care/-gare 动词在将来时加 h 保硬音（cercare → cercherò, pagare → pagherò）",
+            "usage": "Cercherò un lavoro a Shanghai. 我会在上海找工作。"
+          },
+          {
+            "word": "non vedo l'ora",
+            "pos": "惯用语",
+            "zh": "迫不及待；等不及了",
+            "form": "直译「我看不到那个时刻」，后接 di + 原形",
+            "usage": "Non vedo l'ora di partire! 我迫不及待想出发了！"
+          },
+          {
+            "word": "lo scambio",
+            "pos": "阳性名词",
+            "zh": "交换项目",
+            "form": "s+辅音开头，定冠词用 lo",
+            "usage": "uno studente in scambio 交换生"
+          },
+          {
+            "word": "sfida impegnativa",
+            "pos": "名词+形容词",
+            "zh": "充满挑战的任务",
+            "form": "la sfida（阴性）+ impegnativa",
+            "usage": "È una bella sfida. 这是一个很棒的挑战。"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "简单将来时核心不规则词干（背熟这 8 个覆盖 90% 口语）",
+            "inText": "che cosa farai / andrò in Sicilia / vedrete / sarà una sfida / avrai successo",
+            "explain": "essere→sarò, avere→avrò, andare→andrò, fare→farò, potere→potrò, dovere→dovrò, volere→vorrò, vedere→vedrò。词尾统一是 -ò, -ai, -à, -emo, -ete, -anno！",
+            "examples": [
+              "Domani dovrò studiare tutto il giorno. 明天我得学一整天。",
+              "L'anno prossimo potrò parlare molto meglio. 明年我就能说得更好了。"
+            ]
+          },
+          {
+            "pattern": "Appena + 将来时，+ 将来时（一……就……）",
+            "inText": "Appena finirò l'ultimo esame orale, partirò subito.",
+            "explain": "口语谈计划时的超自然高级衔接：不要总用 e poi，换用 appena 立刻显出 A2/B1 水平。",
+            "examples": [
+              "Appena avrò tempo, ti scriverò. 我一有时间就给你写信。",
+              "Appena tornerò a casa, cucinerò. 我一回家就做饭。"
+            ]
+          },
+          {
+            "pattern": "Sono sicuro/a che + 将来时（我相信……将会……）",
+            "inText": "Sono sicuro che avrai grande successo!",
+            "explain": "表达对未来的积极预测或鼓励，口语收尾极佳。",
+            "examples": [
+              "Sono sicuro che l'esame andrà bene. 我相信考试会顺利的。",
+              "Penso che domani farà bel tempo. 我觉得明天天气会不错。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Dove andrà lo studente appena finirà gli esami?",
+            "考完试后这位学生打算去哪里？",
+            [
+              "A Parigi da solo.",
+              "In Sicilia con i suoi due coinquilini.",
+              "Subito a Shanghai."
+            ],
+            1,
+            "文中说：Andrò in Sicilia con i miei due coinquilini。"
+          ],
+          [
+            "Che lavoro cercherà in futuro?",
+            "他未来想找什么工作？",
+            [
+              "Il professore di italiano.",
+              "Il product manager nel settore dell'intelligenza artificiale.",
+              "Il cuoco in un ristorante."
+            ],
+            1,
+            "文中说：Cercherò un lavoro come product manager nel settore dell'intelligenza artificiale。"
+          ]
+        ]
       }
     ]
   },
@@ -5088,6 +7125,149 @@ const READING = [
           [
             "l'altro ieri / fine settimana / giorno lavorativo",
             "前天 / 周末 / 工作日（日历高频词）"
+          ]
+        ]
+      },
+      {
+        "id": "u15-natale",
+        "title": "Il clima di Milano e le feste d'inverno",
+        "zh": "米兰的气候变化与意大利冬季节日",
+        "kind": "拓展精读",
+        "level": "A2",
+        "audio": "audio/r/u15-natale.m4a",
+        "s": [
+          [
+            "A Milano il tempo cambia spesso da una stagione all'altra.",
+            "在米兰，不同季节之间的天气变化很大。"
+          ],
+          [
+            "In primavera fa mite e i parchi si riempiono di fiori, anche se ogni tanto piove.",
+            "春天温和宜人，公园开满鲜花，尽管时不时会下雨。"
+          ],
+          [
+            "In estate invece fa molto caldo e umido, quindi in agosto la città si svuota quasi del tutto.",
+            "而夏天又热又闷，所以八月整座城市几乎都空了。"
+          ],
+          [
+            "Il quindici agosto gli italiani festeggiano Ferragosto e molti vanno al mare o in montagna.",
+            "八月十五日意大利人庆祝圣母升天节（八月节），很多人去海边或山上。"
+          ],
+          [
+            "In autunno il cielo diventa spesso nuvoloso, tira vento e la mattina c'è la nebbia.",
+            "秋天经常阴天、刮风，早上还会有雾。"
+          ],
+          [
+            "In inverno fa freddo: di solito la temperatura scende vicino allo zero e sulle Alpi nevica.",
+            "冬天很冷：气温通常降到零度附近，阿尔卑斯山上会下雪。"
+          ],
+          [
+            "Nonostante il freddo, dicembre è il mio mese preferito grazie all'atmosfera delle feste.",
+            "尽管天冷，十二月是我最喜欢的月份，因为节日气氛太棒了。"
+          ],
+          [
+            "Il sette dicembre a Milano è la festa di Sant'Ambrogio, il patrono della città.",
+            "十二月七日是米兰的城市守护神圣安布罗焦节。"
+          ],
+          [
+            "Poi il venticinque dicembre si festeggia il Natale in famiglia, mangiando il panettone, il dolce tipico milanese.",
+            "接着十二月二十五日大家和家人一起过圣诞节，吃米兰特色甜点圣诞面包（panettone）。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "fa mite / fa caldo / fa freddo",
+            "pos": "天气动词 fare",
+            "zh": "温和 / 热 / 冷",
+            "form": "描述气温和整体天气用非人称 fa + 形容词",
+            "usage": "Oggi fa bel tempo. 今天天气好。/ Fa molto freddo. 很冷。"
+          },
+          {
+            "word": "tira vento / c'è la nebbia",
+            "pos": "天气固定搭配",
+            "zh": "刮风 / 有雾",
+            "form": "刮风常用 tira vento 或 c'è vento；有雾用 c'è la nebbia",
+            "usage": "Oggi c'è il sole ma tira vento forte."
+          },
+          {
+            "word": "piove / nevica",
+            "pos": "天气动词",
+            "zh": "下雨 / 下雪",
+            "form": "piovere / nevicare 只有第三人称单数",
+            "usage": "Fuori piove forte. 外面下大雨。"
+          },
+          {
+            "word": "il quindici agosto / il venticinque dicembre",
+            "pos": "日期表达",
+            "zh": "8 月 15 日 / 12 月 25 日",
+            "form": "il + 基数词 + 月份（月份小写！1 号用 il primo）",
+            "usage": "Oggi è il due gennaio. 今天是一月二号。"
+          },
+          {
+            "word": "nonostante",
+            "pos": "让步介词",
+            "zh": "尽管；虽然",
+            "form": "nonostante + 名词（无需变位，口语极好用）",
+            "usage": "Nonostante la pioggia, siamo usciti. 尽管下雨我们还是出门了。"
+          },
+          {
+            "word": "si festeggia",
+            "pos": "无人称 si",
+            "zh": "人们庆祝……",
+            "form": "si + 第三人称动词，表「大家/人们通常……」",
+            "usage": "In Italia si mangia il panettone a Natale."
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "季节与天气表达：in primavera / in estate / in autunno / in inverno",
+            "inText": "In estate fa molto caldo e umido; in autunno c'è la nebbia; in inverno fa freddo e nevica.",
+            "explain": "谈天气三种句型：fa + 形容词（fa caldo/freddo/bel tempo），c'è + 天气名词（c'è il sole/vento/la nebbia），天气动词（piove/nevica）。",
+            "examples": [
+              "Che tempo fa oggi? Oggi c'è il sole ma fa fresco. 今天天气如何？出太阳但挺凉快。",
+              "In primavera piove spesso. 春天常下雨。"
+            ]
+          },
+          {
+            "pattern": "日期公式：il + 日期数字 + 月份（小写）",
+            "inText": "Il sette dicembre è Sant'Ambrogio; il venticinque dicembre si festeggia il Natale.",
+            "explain": "意大利语月份和星期全部小写，日期前加定冠词 il（8号/11号用 l'otto / l'undici，1号用 il primo）。",
+            "examples": [
+              "Il mio compleanno è il ventuno ottobre. 我生日是十月二十一日。",
+              "Il primo maggio è la Festa dei Lavoratori. 五月一日是劳动节。"
+            ]
+          },
+          {
+            "pattern": "anche se… / nonostante + 名词（高级转折句）",
+            "inText": "Anche se ogni tanto piove. / Nonostante il freddo, dicembre è il mio mese preferito.",
+            "explain": "口语里用 anche se（尽管+句子）和 nonostante（尽管+名词），让表达瞬间更有逻辑层次。",
+            "examples": [
+              "Esco anche se fa freddo. 尽管冷我还是出门。",
+              "Nonostante il traffico, sono arrivato in orario. 尽管堵车我还是准时到了。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Che cosa festeggiano i milanesi il 7 dicembre?",
+            "米兰人在 12 月 7 日庆祝什么节日？",
+            [
+              "Ferragosto.",
+              "La festa di Sant'Ambrogio, il patrono della città.",
+              "Capodanno."
+            ],
+            1,
+            "文中说：Il sette dicembre a Milano è la festa di Sant'Ambrogio, il patrono della città。"
+          ],
+          [
+            "Qual è il dolce tipico milanese del Natale?",
+            "米兰圣诞节的特色甜点是什么？",
+            [
+              "Il tiramisù.",
+              "Il panettone.",
+              "Il gelato."
+            ],
+            1,
+            "文中说：mangiando il panettone, il dolce tipico milanese。"
           ]
         ]
       }
@@ -5403,6 +7583,153 @@ const READING = [
           [
             "tutti i giorni / qualche volta / tutto il mondo",
             "每天 / 有时候 / 全世界（高频数量时间短语）"
+          ]
+        ]
+      },
+      {
+        "id": "u16-videochiamata",
+        "title": "Una videochiamata con la famiglia a Shanghai",
+        "zh": "和上海家人视频通话（家庭与直接宾语代词）",
+        "kind": "实战对话",
+        "level": "A2",
+        "audio": "audio/r/u16-videochiamata.m4a",
+        "s": [
+          [
+            "Ciao mamma! Ciao papà! Come state? Vi vedo benissimo oggi!",
+            "嗨妈妈！嗨爸爸！你们好吗？我今天看你们画面超清楚！"
+          ],
+          [
+            "Ciao tesoro! Noi stiamo bene. E tu, lo mangi bene lì a Milano?",
+            "嗨宝贝！我们挺好的。你呢，在米兰吃得好吗？"
+          ],
+          [
+            "Sì, mamma, non preoccuparti! I miei coinquilini cucinano benissimo e li aiuto ogni sera.",
+            "吃得好，妈妈别担心！我室友做饭超好吃，我每天晚上都帮他们。"
+          ],
+          [
+            "Che bravi! E la pasta italiana la cucini spesso anche tu?",
+            "真棒！那意大利面你自己也经常做吗？"
+          ],
+          [
+            "Certo, la preparo almeno tre volte alla settimana e mi viene proprio buona!",
+            "当然，我每周至少做三次，而且做得还真不错！"
+          ],
+          [
+            "A proposito, hai sentito tua nonna ultimamente? Ti pensa sempre!",
+            "对了，你最近联系外婆了吗？她一直惦记着你呢！"
+          ],
+          [
+            "Sì, l'ho chiamata proprio ieri sera: le ho mandato le foto del lago di Garda.",
+            "联系了，我昨晚刚给她打过电话：我把加尔达湖的照片发给她了。"
+          ],
+          [
+            "Che bella notizia! Anche tuo zio e i tuoi cugini ti salutano tanto.",
+            "真是个好消息！你舅舅和你的表兄弟姐妹们也向你问好。"
+          ],
+          [
+            "Salutali tutti da parte mia! Quando torno a settembre, vi porto dei regali dall'Italia.",
+            "替我向他们大家问好！等我九月回去，给你们带意大利的礼物。"
+          ],
+          [
+            "Ti aspettiamo con gioia! Studia bene ma riposati anche, mi raccomando!",
+            "我们开心地等你！好好学习但也要注意休息，千万记住啊！"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "vi vedo / li aiuto / la preparo",
+            "pos": "直接宾语代词",
+            "zh": "我看见你们 / 我帮他们 / 我准备它",
+            "form": "mi(我), ti(你), lo(他/它阳), la(她/它阴), ci(我们), vi(你们), li(他们阳), le(她们阴)",
+            "usage": "Compri il pane? Sì, lo compro. / Vedi Maria? Sì, la vedo."
+          },
+          {
+            "word": "l'ho chiamata",
+            "pos": "代词+近过去时",
+            "zh": "我给她打过电话了",
+            "form": "lo/la 遇 avere 缩成 l'，且过去分词必须与代词性数配合（la→chiamata, li→chiamati）",
+            "usage": "Hai visto i ragazzi? Sì, li ho visti!"
+          },
+          {
+            "word": "tua nonna / tuo zio vs i tuoi cugini",
+            "pos": "亲属物主形容词",
+            "zh": "你外婆 / 你舅舅 vs 你的表亲们",
+            "form": "单数近亲不加冠词（mia madre, tuo zio），但复数亲属必须加冠词（i miei genitori, i tuoi cugini）",
+            "usage": "mio fratello（单数无冠词）vs i miei fratelli（复数有冠词）"
+          },
+          {
+            "word": "salutali",
+            "pos": "祈使式+代词",
+            "zh": "代我向他们问好",
+            "form": "祈使式 tu/noi/voi 时，代词贴在动词后面连写（saluta + li = salutali）",
+            "usage": "Chiamami! 给我打电话！/ Leggilo! 读读它！"
+          },
+          {
+            "word": "mi viene proprio buona",
+            "pos": "惯用表达 venire",
+            "zh": "我做得真好吃（成品很棒）",
+            "form": "venire + 形容词表示菜/照片/作品「做出来的效果」",
+            "usage": "La foto è venuta benissimo! 照片拍得太棒了！"
+          },
+          {
+            "word": "mi raccomando",
+            "pos": "口语叮嘱",
+            "zh": "我嘱咐你；千万记住啊",
+            "form": "意大利父母/老师最爱用的叮嘱语气词",
+            "usage": "Copriti bene, mi raccomando! 穿暖和点，千万记住！"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "直接宾语代词 lo / la / li / le（放动词前，代替已知宾语）",
+            "inText": "La pasta italiana la cucini spesso? Certo, la preparo tre volte alla settimana.",
+            "explain": "避免重复同一个名词：阳单 lo，阴单 la，阳复 li，阴复 le。遇近过去时，分词必须跟着代词变性数！",
+            "examples": [
+              "Leggi il giornale? Sì, lo leggo ogni mattina. 你看报吗？是的，我每天早上看。",
+              "Hai comprato le mele? Sì, le ho comprate. 你买苹果了吗？是的，我买了。"
+            ]
+          },
+          {
+            "pattern": "亲属名词 + 物主形容词规则（必考陷阱！）",
+            "inText": "Hai sentito tua nonna? / Anche tuo zio e i tuoi cugini ti salutano.",
+            "explain": "单数亲属（mia madre, tuo padre, mio fratello, mia nonna, tuo zio）去掉定冠词！但有 4 个例外必须保留冠词：①复数（i miei genitori）②loro（la loro madre）③带形容词（la mia cara nonna）④爱称/昵称（la mia mamma, il mio fratellino）。",
+            "examples": [
+              "Mio padre lavora a Shanghai. 我爸爸在上海工作。",
+              "I miei genitori vengono a trovarmi. 我父母来看我。"
+            ]
+          },
+          {
+            "pattern": "Salutali da parte mia!（转达问候）",
+            "inText": "Salutali tutti da parte mia!",
+            "explain": "写信、发消息、打电话结尾万能句：Saluta + 人 + da parte mia。",
+            "examples": [
+              "Saluta tua sorella da parte mia! 替我向你姐姐问好！",
+              "Un caro saluto a tutti! 向大家致以亲切的问候！"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Che cosa ha fatto lo studente ieri sera per la nonna?",
+            "这位学生昨晚为外婆做了什么？",
+            [
+              "Le ha scritto una lettera cartacea.",
+              "L'ha chiamata e le ha mandato le foto del lago di Garda.",
+              "Le ha comprato un biglietto aereo."
+            ],
+            1,
+            "文中说：l'ho chiamata proprio ieri sera: le ho mandato le foto del lago di Garda。"
+          ],
+          [
+            "Quando tornerà a casa a Shanghai?",
+            "他什么时候回上海的家？",
+            [
+              "A luglio.",
+              "A settembre.",
+              "A dicembre."
+            ],
+            1,
+            "文中说：Quando torno a settembre, vi porto dei regali dall'Italia。"
           ]
         ]
       }
@@ -5725,6 +8052,153 @@ const READING = [
           [
             "chiacchierare / pranzare / ritardare",
             "闲聊 / 吃午饭 / 迟到、延误（日常高频动词）"
+          ]
+        ]
+      },
+      {
+        "id": "u17-orale",
+        "title": "Prepararsi all'esame orale: strategie e sicurezza",
+        "zh": "备战意大利语口语考试：策略、连接词与自信表达",
+        "kind": "口语情景",
+        "level": "A2",
+        "audio": "audio/r/u17-orale.m4a",
+        "s": [
+          [
+            "Tra pochi giorni ho l'esame orale di italiano e, sinceramente, sono un po' nervoso.",
+            "过几天我就有意大利语口语考试了，说实话，我有点紧张。"
+          ],
+          [
+            "È normalissimo! Prima di tutto, ricorda che i professori vogliono sentirti comunicare, non cercano la perfezione.",
+            "这太正常了！首先记住，教授们想听你交流，并不是在追求完美。"
+          ],
+          [
+            "Ma se dimentico una parola difficile nel mezzo di una frase, che cosa devo fare?",
+            "但如果我在句子中间忘了某个难词，我该怎么办？"
+          ],
+          [
+            "Non fermarti in silenzio! Puoi spiegare il concetto con parole più semplici oppure usare un sinonimo.",
+            "千万别沉默卡壳！你可以用更简单的词解释概念，或者换个近义词。"
+          ],
+          [
+            "Ottimo consiglio! E quali espressioni mi aiutano a collegare meglio le idee?",
+            "超棒的建议！那哪些表达能帮我更好地把想法串联起来？"
+          ],
+          [
+            "Usa connettivi come 'prima di tutto', 'inoltre', 'per esempio', 'secondo me' e 'infine'.",
+            "用这些连接词：比如「首先」「此外」「例如」「在我看来」和「最后」。"
+          ],
+          [
+            "E se il professore fa una domanda che non capisco subito al cento per cento?",
+            "那如果教授问了一个我一时没百分之百听懂的问题呢？"
+          ],
+          [
+            "Chiedi tranquillamente: 'Scusi, potrebbe ripetere la domanda, per favore?' oppure 'Intende dire…?'",
+            "坦然地问：「不好意思，请问您能把问题重复一遍吗？」或者「您的意思是……？」"
+          ],
+          [
+            "Così guadagno anche qualche secondo per organizzare la risposta con calma!",
+            "这样我还能争取几秒钟，冷静地组织回答！"
+          ],
+          [
+            "Esatto! Se parli con chiarezza, colleghi bene le frasi e sorridi, farai un'ottima figura.",
+            "没错！只要你表达清晰、句子衔接自然并且面带微笑，你一定会表现非常出色。"
+          ]
+        ],
+        "notes": [
+          {
+            "word": "prima di tutto / inoltre / infine",
+            "pos": "逻辑连接词",
+            "zh": "首先 / 此外 / 最后",
+            "form": "口语长回答的骨架词，避免只会说 e… e…",
+            "usage": "Prima di tutto studio, inoltre faccio sport, infine mi riposo."
+          },
+          {
+            "word": "secondo me",
+            "pos": "观点引导词",
+            "zh": "在我看来；我认为",
+            "form": "比 io penso che 更轻快自然，且后面直接用陈述式",
+            "usage": "Secondo me Milano è una città molto stimolante."
+          },
+          {
+            "word": "potrebbe ripetere…?",
+            "pos": "条件式礼貌请求",
+            "zh": "您能重复一下吗？",
+            "form": "potere 的尊称条件式，考场救命金句！",
+            "usage": "Scusi, potrebbe parlare un po' più lentamente?"
+          },
+          {
+            "word": "Intende dire…?",
+            "pos": "确认理解句",
+            "zh": "您的意思是……吗？",
+            "form": "intendere 的尊称现在时",
+            "usage": "Scusi, intende dire la mia vita a Milano?"
+          },
+          {
+            "word": "guadagnare tempo",
+            "pos": "动词短语",
+            "zh": "争取时间",
+            "form": "guadagnare（赢得/赚取）+ tempo",
+            "usage": "Così guadagno qualche secondo per pensare."
+          },
+          {
+            "word": "fare un'ottima figura",
+            "pos": "地道惯用语",
+            "zh": "表现出色；留下极好印象",
+            "form": "fare bella/ottima figura（反义：fare brutta figura 出丑）",
+            "usage": "All'esame orale farai un'ottima figura!"
+          }
+        ],
+        "patterns": [
+          {
+            "pattern": "口语长回答四步骨架：Prima di tutto… → Inoltre… → Per esempio… → Infine / Secondo me…",
+            "inText": "Usa connettivi come 'prima di tutto', 'inoltre', 'per esempio', 'secondo me' e 'infine'.",
+            "explain": "博科尼口语考试拿高分的秘密武器：即使词汇简单，只要结构清晰、连接词自然，分数就会显著拉高！",
+            "examples": [
+              "Prima di tutto mi piace Milano per l'università; inoltre ci sono tanti musei.",
+              "Per esempio, la domenica vado spesso ai Navigli."
+            ]
+          },
+          {
+            "pattern": "考场救命三连（没听清 / 忘词 / 争取思考时间）",
+            "inText": "Scusi, potrebbe ripetere la domanda, per favore? / Intende dire…?",
+            "explain": "绝对不要干坐着沉默或说英文！用纯正意大利语请考官重复或解释，本身就是交际能力加分项。",
+            "examples": [
+              "Scusi, non ho capito bene l'ultima parola.",
+              "È una domanda interessante, ci penso un attimo…"
+            ]
+          },
+          {
+            "pattern": "Se + 现在时，+ 祈使式/将来时（条件句）",
+            "inText": "Se parli con chiarezza, farai un'ottima figura.",
+            "explain": "表达「如果……就会……」的现实条件句，从句用现在时，主句用将来时或祈使式。",
+            "examples": [
+              "Se ripassi ogni giorno, supererai l'esame facilmente. 如果你每天复习，就会轻松过考。",
+              "Se hai dubbi, chiedi subito al professore. 如果有疑问，马上问老师。"
+            ]
+          }
+        ],
+        "q": [
+          [
+            "Che cosa bisogna fare se si dimentica una parola durante l'esame orale?",
+            "口语考试时如果忘了一个词该怎么办？",
+            [
+              "Restare in silenzio.",
+              "Spiegare il concetto con parole più semplici o usare un sinonimo.",
+              "Rispondere in inglese."
+            ],
+            1,
+            "文中建议：Non fermarti in silenzio! Puoi spiegare il concetto con parole più semplici oppure usare un sinonimo。"
+          ],
+          [
+            "Quale frase è utile se non si capisce subito la domanda del professore?",
+            "如果一时没听懂教授的问题，哪句话很有用？",
+            [
+              "Non lo so, basta.",
+              "Scusi, potrebbe ripetere la domanda, per favore?",
+              "Andiamo avanti."
+            ],
+            1,
+            "文中给出了考场救命句：Scusi, potrebbe ripetere la domanda, per favore?。"
           ]
         ]
       }
